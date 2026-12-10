@@ -1,0 +1,247 @@
+VIDEO EDIT PLAN — BASED ON THE AVAILABLE MATERIALS
+Simon Xia | CID 02580219 | DESE71003 Sensing and Internet of Things
+Target running time: 4:20, including title and credits. Handbook maximum: 5:00.
+
+This plan uses the footage and photographs described by Simon. The original media
+files have not been inspected here; trim each selection to what its picture and
+sound actually show. The current robot footage and the separate recording-software
+demonstration must remain distinguishable.
+
+EDITING APPROACH
+Start with the experience of using the robot, then reveal its sensing and hardware.
+Use the second half to explain what the recorder measures and how to read its charts.
+Keep the original sound for the time/weather exchange; use English narration for
+the other sections. Photograph labels should name a component and its function.
+Record each HTML section separately at a readable scale; cut between sections
+instead of slowly scrolling the entire page. Avoid repeating all numeric values.
+
+The timing below is an editing target, not a handbook-prescribed structure.
+The handbook requires a video no longer than five minutes and an accessible link
+on the report cover. Source and AI attribution remain part of the submission.
+
+
+0:00–0:12 | Purpose and overall view
+
+Picture / edit:
+Use the existing orbit shot. Begin with the assembled robot; add the title, Simon Xia, CID 02580219 and DESE71003. Keep the orbit short rather than showing a full slow revolution.
+
+English narration:
+“I’m Simon Xia. This is my desktop robot, built to support interaction through voice, touch and infrared sensing.”
+
+Suggested on-screen label:
+Recorded prototype footage
+
+0:12–0:30 | Touch: outside and inside
+
+Picture / edit:
+First show touching the assembled head. Cut to the head-cover-off clip and direct contact with the touch module. Insert the touch-module photograph for about 3 seconds, with a small TTP223 label. Do not replay the same response repeatedly.
+
+English narration:
+“Touch provides a direct user input. Removing the head cover reveals the touch module behind that interaction.”
+
+Suggested on-screen label:
+Touch input / TTP223 module
+
+0:30–0:55 | Time and weather dialogue
+
+Picture / edit:
+Show one clear time question and response, then a short weather exchange. Keep the original robot audio. Speak the introduction before the dialogue, not over it. Remove waiting time with a visible cut; do not alter the meaning of an answer.
+
+English narration:
+“The voice assistant uses the GitHub open-source Xiaozhi ESP32 framework. These examples show short exchanges about the time and weather.”
+
+Suggested on-screen label:
+Voice framework: Xiaozhi ESP32 / github.com/78/xiaozhi-esp32
+
+0:55–1:13 | Head movement in two visible states
+
+Picture / edit:
+Put the active-state head-shake clip first and the resting-state clip second, around 7–8 seconds each. Label the visible display states. Do not label the latter ESP32 deep sleep or imply power consumption was measured.
+
+English narration:
+“Here the head moves with an active expression, followed by movement with a resting expression. These clips show the visible behaviour in each state.”
+
+Suggested on-screen label:
+Active display / Resting display
+
+1:13–1:31 | Two infrared inputs
+
+Picture / edit:
+Show one side’s IR detection clip, then the other. Keep the stimulus and sensor visible together. Use Side A / Side B unless GPIO-to-physical-side mapping has been checked; do not infer the mapping from the contradictory drawings.
+
+English narration:
+“The two side-mounted infrared modules provide separate trigger inputs. They detect changes at their digital outputs; they do not measure distance or establish that a person is present.”
+
+Suggested on-screen label:
+Infrared input A / Infrared input B
+
+1:31–1:48 | Microphone, speaker and display
+
+Picture / edit:
+Use the INMP441 microphone photograph for about 6 seconds, speaker photograph for 5 seconds and display photograph for 6 seconds. Add one short label to each. The touch photograph already appears at 0:12–0:30.
+
+English narration:
+“The INMP441 microphone captures audio. The speaker provides spoken output, while the display shows the robot’s expression. The microphone is a hardware module, not the computer’s microphone.”
+
+Suggested on-screen label:
+INMP441: audio input / Speaker: audio output / OLED: visual feedback
+
+1:48–2:05 | Servos, controller and power
+
+Picture / edit:
+Use the two-servo demonstration for 8 seconds, then the ESP32 and power-module video for 9 seconds. Point out the yaw and pitch functions only where the mechanism or clip supports the mapping.
+
+English narration:
+“Two servos move the head in yaw and pitch. The ESP32-S3 handles control, with a separate supply for the servos.”
+
+Suggested on-screen label:
+Yaw / Pitch / ESP32-S3 / Servo power
+
+2:05–2:18 | Transition to the recording software
+
+Picture / edit:
+Open output/demo/SIOT Device_Seven_Day_Demo.html. Show the synthetic label in its header and the Robot signals / Commanded pose section. Add a transition card: Separate software demonstration. Do not present the dashboard as a live trace of the preceding footage.
+
+English narration:
+“The next section is a separate software demonstration. These generated records illustrate the dashboard; they were not captured from the clips just shown.”
+
+Suggested on-screen label:
+Synthetic demonstration — not hardware measurements
+
+2:18–2:32 | Coverage and missing time
+
+Picture / edit:
+Show Last seven days and the quality line. Click 5 Dec (2026-12-05), then show the daily Sound and input activity plot with the 16:00–17:30 gap. Do not interpret the shorter day as an observed power failure: it is a deliberate fixture gap. Restore 8 Dec before recording later segments.
+
+English narration:
+“This panel reports how much of the time window contains samples. Selecting a day reveals missing periods, which remain empty rather than being filled in.”
+
+Suggested on-screen label:
+Coverage uses received samples; gaps remain empty
+
+2:32–2:48 | Relative sound level
+
+Picture / edit:
+Frame Seven-day relative sound level. Pause over one data point for its tooltip. Keep the horizontal time axis and vertical dBFS axis visible. Use a hard cut to this section rather than a long scroll.
+
+English narration:
+“The sound chart shows hourly means of valid microphone-level features. The units are relative dBFS, not calibrated sound pressure. Here, the pattern is generated for the demonstration.”
+
+Suggested on-screen label:
+Hourly mean of valid dBFS snapshots
+
+2:48–3:03 | Digital inputs
+
+Picture / edit:
+Frame Digital input activity so all three separate tracks and dates are visible. Move the cursor once from IR GPIO12 to IR GPIO13 and Touch. Do not point at a peak and claim a real person approached.
+
+English narration:
+“These tracks separate the two infrared inputs and touch. Each value is the fraction of received samples that was active during that hour, not a detection-accuracy score.”
+
+Suggested on-screen label:
+IR GPIO12 / IR GPIO13 / Touch; hourly active-sample fraction
+
+3:03–3:18 | Voice states
+
+Picture / edit:
+Frame Voice states including the Idle summary above the bars. Keep the bar values visible. Point briefly to listening, speaking and connecting; do not rename connecting as thinking.
+
+English narration:
+“Idle is listed separately so the other voice states are easier to compare. Every percentage still uses all received samples. These shares are not measured conversation durations.”
+
+Suggested on-screen label:
+Native software states; share of all received samples
+
+3:18–3:33 | Inputs versus commands
+
+Picture / edit:
+Frame Input and action events. Indicate the green input-edge bars first, then the orange command-start bars. A bar counts events rather than seconds. Do not calculate physical success from these two groups.
+
+English narration:
+“Green bars count input events. Orange bars count started motion commands. The distinction matters: the software issuing a command does not prove that the mechanism completed the movement.”
+
+Suggested on-screen label:
+Input events ≠ measured physical responses
+
+3:33–3:51 | Inspect commanded movement
+
+Picture / edit:
+Use 8 Dec. Frame Commanded pose for selected day and the Time range selector. Change Full day to 18:00–19:00. Pause over a point; then indicate a vertical range mark. Keep the blue/yaw and orange/pitch explanation visible. This is a view of minute summaries, not raw high-speed servo samples.
+
+English narration:
+“I can focus on one hour to inspect the motion commands. The lines show minute means, and the vertical marks show the range within each minute. These are commanded angles, not measured servo positions.”
+
+Suggested on-screen label:
+Blue: yaw / Orange: pitch / Mean and range; no position feedback
+
+3:51–4:07 | Event trace and backend
+
+Picture / edit:
+Frame Interaction events for 8 Dec. The latest rows include command 822: command_started, target_commanded_unverified and command_completed_unverified. Point to the shared Command ID, Source and Received columns. Overlay a short pipeline: ESP32 → USB → Python validation → SQLite → HTML / CSV. The standalone page has no download links; exported CSV files are available separately in the project package.
+
+English narration:
+“In the recording software, Python validates incoming frames before storing them in SQLite. Timestamps and command IDs connect events in the log. The HTML displays summaries, while CSV preserves detailed records.”
+
+Suggested on-screen label:
+Backend: validate → store → summarise → export
+
+4:07–4:20 | Conclusion and credits
+
+Picture / edit:
+Return to the assembled robot for 5 seconds, then hold a readable credit card for 8 seconds. Include Simon Xia, 02580219, Xiaozhi GitHub, design-source attribution via report reference [3], and ChatGPT/Codex assistance. Add only verified public code/data/video URLs.
+
+English narration:
+“This prototype brings together voice, touch and infrared input. Next, genuine recordings will test response reliability. Sources and AI assistance are credited in the report.”
+
+Suggested on-screen label:
+Next: genuine recording and physical-response checks
+
+HTML RECORDING CHECKLIST
+1. Use the standalone demonstration file, not the empty live recorder:
+   output/demo/SIOT Device_Seven_Day_Demo.html
+2. Record on a desktop at 1920×1080 if available. Keep labels readable; a separate
+   cropped take of each chart is more useful than one tiny full-page recording.
+3. Show the synthetic label in the page header at the transition. Keep a small
+   “Synthetic demonstration” overlay throughout the generated-data footage.
+4. Coverage take: select 5 Dec and show the deliberately missing afternoon interval.
+5. Return to 8 Dec before the later takes. Keep the page at that date for the
+   pose and event views; otherwise the command IDs and displayed traces differ.
+6. Pose take: select Full day, start recording, then select 18:00–19:00.
+7. Backend take: show the event table and the pipeline overlay. The HTML alone
+   does not show a running Python process or SQLite transaction. Do not describe
+   it as proof of a hardware-to-database recording session.
+8. Export files are supplied separately in the project package. There are no
+   download links in this standalone view. The sample file is
+   synthetic_samples.csv.gz; the event file is synthetic_events.csv.
+9. Skip Independent observations and Manual response check in this cut: no
+   independent real labels or assessed trials have been supplied. Do not invent
+   an accuracy, response-success or false-trigger percentage.
+10. Do not describe the demo's 0 ms queue median as real instantaneous response.
+    It is a property of the scripted fixture, not a hardware latency measurement.
+
+FOOTAGE NOTES
+- “Resting” names the visible expression/state in the supplied clip. It is not a
+  claim that the ESP32 enters deep sleep, or that power consumption was tested.
+- Demonstrating a weather/time reply does not establish the answer's accuracy.
+  Preserve the actual question and reply; do not replace them with an invented one.
+- The two physical IR sides are not assigned GPIO numbers until their mapping is
+  checked. The dashboard deliberately retains GPIO12/GPIO13 identifiers.
+- Show only the response visible in each clip. Do not infer that touch, infrared
+  or a voice state caused a movement merely because the shots are next to each other.
+- The recording firmware's hardware integration is still unverified. Do not imply
+  that the existing working robot is already emitting the demonstrated WL1 data.
+
+CLOSING CARD
+Simon Xia — 02580219
+Voice framework: https://github.com/78/xiaozhi-esp32
+Assembly / interaction source: report reference [3]
+AI assistance: ChatGPT/Codex — implementation, tests, synthetic visualization,
+report drafting and video planning
+Code / data / video: add the actual accessible URLs before submission
+
+IF YOU NEED TO SHORTEN THE EDIT
+Trim 5 seconds from the orbit, 5 from the photos, and 5 from the two state clips.
+Keep one complete voice exchange and use only a brief excerpt of the other.
+Do not save time by removing the data-source label or the source credits.
+A cut around four minutes is adequate; the five-minute allowance is a ceiling.
+If the voice replies need more time, use the 40-second margin while staying below 5:00.

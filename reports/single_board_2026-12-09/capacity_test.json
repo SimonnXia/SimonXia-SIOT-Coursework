@@ -1,0 +1,9 @@
+{
+  "evidence": "SYNTHETIC CAPACITY TEST ONLY; temporary DB deleted",
+  "rows": 604800,
+  "insert_seconds": 3.882,
+  "dashboard_seconds": 2.893,
+  "database_bytes": 648593408,
+  "returned_samples": 604797,
+  "minute_bins": 204
+}

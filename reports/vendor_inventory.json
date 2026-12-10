@@ -1,0 +1,210 @@
+[
+  {
+    "path": "device robot/设备机器人套装/底部安装图/底部安装图.jpg",
+    "bytes": 176932
+  },
+  {
+    "path": "device robot/设备机器人套装/接线/接线图.png",
+    "bytes": 2853822
+  },
+  {
+    "path": "device robot/设备机器人套装/注意.txt",
+    "bytes": 880
+  },
+  {
+    "path": "device robot/设备机器人套装/烧录/烧录.docx",
+    "bytes": 11312
+  },
+  {
+    "path": "device robot/设备机器人套装/组装视频/组装.docx",
+    "bytes": 10685
+  },
+  {
+    "path": "device robot/设备机器人套装/组装视频/组装视频.mp4",
+    "bytes": 468591692
+  },
+  {
+    "path": "device robot/设备机器人套装/舵机微调视频/舵机微调.mp4",
+    "bytes": 83138240
+  },
+  {
+    "path": "device robot/设备机器人套装/舵机微调视频/舵机微调.txt",
+    "bytes": 174
+  },
+  {
+    "path": "device robot/设备机器人套装/错误示例解决.zip",
+    "bytes": 626025
+  },
+  {
+    "path": "device robot/设备机器人套装/问题如若发现电源模块与图片不符立即联系客服更换不要操作.txt",
+    "bytes": 81
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/2.Flash烧录固件（无IDF开发环境）.pdf",
+    "bytes": 528475
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/3.如何配置设备 Wi-Fi .pdf",
+    "bytes": 809021
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/使用前必读！.txt",
+    "bytes": 187
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/做前必读-套件清单.txt",
+    "bytes": 97
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机固件/merged-binary.bin",
+    "bytes": 4237776
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机固件.zip",
+    "bytes": 1536351
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/bin/merged-binary.bin",
+    "bytes": 4237776
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/combine/SUCCESS.txt",
+    "bytes": 9
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/combine/target.bin",
+    "bytes": 4237776
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/configure/esp32s3/security.conf",
+    "bytes": 797
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/configure/esp32s3/spi_download.conf",
+    "bytes": 1936
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/configure/esp32s3/utility.conf",
+    "bytes": 261
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/configure/esp8266/hspi_download.conf",
+    "bytes": 1776
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/configure/esp8266/spi_download.conf",
+    "bytes": 1766
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/configure/esp8266/utility.conf",
+    "bytes": 239
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/dl_temp/_temp_by_dltool/downloadPanel1/bootloader.bin_rep",
+    "bytes": 20864
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/dl_temp/_temp_by_dltool/downloadPanel1/merged-binary.bin_rep",
+    "bytes": 4237776
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/dl_temp/bin_tmp/downloadPanel1/merged-binary.bin_rep",
+    "bytes": 4237776
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/doc/Flash_Download_Tool__cn.pdf",
+    "bytes": 857863
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/doc/Flash_Download_Tool__en.pdf",
+    "bytes": 789725
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/doc/release_note.txt",
+    "bytes": 640
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/flash_download_tool_3.9.7.exe",
+    "bytes": 20692963
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/logs/14C19FC8AFBC.txt",
+    "bytes": 4962
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/logs/3030F92002EC.txt",
+    "bytes": 675
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/logs/7CE8B1A56FF8.txt",
+    "bytes": 1209
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/logs/983DAEE695E8.txt",
+    "bytes": 1348
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具/flash_download_tool_3.9.7/logs/F09E9E221924.txt",
+    "bytes": 3338
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/刷机工具.zip",
+    "bytes": 27803589
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/小智源码/xiaozhi-esp32-main.zip",
+    "bytes": 4645296
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/必看！！详细教程视频/CH343驱动下载链接.txt",
+    "bytes": 78
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/必看！！详细教程视频/详细教程视频链接.txt",
+    "bytes": 161
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/必看！！详细教程视频/面包板小智AI使用总教程.mp4",
+    "bytes": 525820152
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/接线之前先确定下麦克风模块的焊接方向.txt",
+    "bytes": 79
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝上焊接/Thumbs.db",
+    "bytes": 29184
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝上焊接/器件放置示意图.jpg",
+    "bytes": 2461094
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝上焊接/完整接线图.jpg",
+    "bytes": 2548971
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝上焊接/成品效果图.jpg",
+    "bytes": 2242678
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝下焊接/Thumbs.db",
+    "bytes": 15360
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝下焊接/器件放置示意图.jpg",
+    "bytes": 2042977
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝下焊接/完整接线图.jpg",
+    "bytes": 2489711
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/第一步接线图/麦克风图标朝下焊接/成品效果图.jpg",
+    "bytes": 2187575
+  },
+  {
+    "path": "xiaozhi ai/面包板版本（小智ai）/面包板小智常见问题与解决.txt",
+    "bytes": 2469
+  }
+]

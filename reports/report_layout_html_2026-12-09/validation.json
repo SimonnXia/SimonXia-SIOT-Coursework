@@ -1,0 +1,14 @@
+{
+  "pages": 10,
+  "main_text_pages": 6,
+  "references_pages": 1,
+  "appendix_pages": 2,
+  "minimum_pdf_text_pt": 10.0,
+  "all_pages_visually_reviewed": true,
+  "video_seconds": 237.933333,
+  "video_limit_seconds": 300,
+  "html_demo_label": "Demo data",
+  "public_links_pending": true,
+  "docx_sha256": "5050e9f6297d2b3f0f6553be69d11bb894b39a48308a6f1b72fc663c5f33d00f",
+  "pdf_sha256": "228916f8b672077156866261c906acc960b78739b477b104a36e02fd0cf5195b"
+}

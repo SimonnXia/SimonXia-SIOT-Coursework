@@ -1,0 +1,39 @@
+Behaviour contract and physical acceptance — reconstruction 1
+
+Documented compatibility
+- Tools: self.device_robot.set_servo(yaw,pitch), center_servo(), get_servo().
+- Both axes are commanded together. Inputs 0..180 are validated, then clamped to configured bounds. Default logical bounds are 60..120; logical centre 90. Pulse mapping 1000..2000us over 0..180, 50Hz, optional axis inversion. Physical calibration is not inferred from these numbers.
+- Trajectory rate: up to 40 logical degrees/s, 20ms worker period. The worker caps elapsed integration to50ms after a scheduling delay, favouring slower recovery over a sudden leap.
+- Sad: pitch60, 1.5s hold; angry: yaw30, 1.5s; happy/laughing: pitch120,1s; crying: pitch45,2s. These numeric angles are reconstruction choices; only direction/duration were stated by the tutorial. All pass through bounds, then return to90. Hold starts after reaching the commanded target.
+- Four queued motions, ten-second pending expiry. Commands run in order; an accepted ID is not execution or physical success. Queue full/PWM disabled produce rejection. There is no physical encoder.
+
+New input policy (not claimed as original manufacturer behaviour)
+- Digital polling20ms with40ms stable debounce. IR active LOW, touch active HIGH assumed; configurable.
+- Touch tap (<600ms): local happy display/action feedback. Hold>=600ms: start push-to-talk, release: stop. BOOT retains Xiaozhi chat toggle / startup WiFi provisioning.
+- IR12 active edge requests yaw120; IR13 yaw60; both active means90. Pitch90. Gated by idle, closed dialogue channel, no pending audio work; two-second retrigger limit. Glance holds500ms, then centres. Physical left/right remains unverified.
+- Voice emotion uses the same queue. Unrecognised emotions do not move servos. Screen graphics are Xiaozhi's retained display assets, not recovered SIOT Device face animations.
+
+Acoustic evidence
+- Existing I2S input task only. 16kHz int16 PCM after vendor 32-bit >>12 conversion and saturation. No second I2S reader.
+- Non-overlapping1600-sample windows: subtract mean, RMS, 20log10(RMS); floor-120dBFS. Saturation invalidates window.
+- Idle/closed dialogue, fresh application poll(<800ms), no playback plus500ms tail, no motor/hold plus1500ms tail. These timing choices are uncalibrated software masks.
+- Partial windows reset on >150ms discontinuity. Ambient availability depends on native wake-word/audio task actually reading input. When it is not reading, snapshots expire rather than manufacture silence.
+
+Acceptance log to fill on hardware
+Test / Expected observation / Result / Evidence file / Date
+1 Wiring and supply / correct3.3V logic and independent5V servos / NOT TESTED
+2 OLED / SH1106 readable; correct orientation / NOT TESTED
+3 INMP441 / repeatable sound changes feature; clipping invalid / NOT TESTED
+4 Voice / wake/listen/speak works on actual configured service / NOT TESTED
+5 IR12 / only physically identified channel toggles / NOT TESTED
+6 IR13 / only physically identified channel toggles / NOT TESTED
+7 Touch / tap vs600ms hold/release produces intended response / NOT TESTED
+8 Yaw / calibrated centre, direction, no cable tension / NOT TESTED
+9 Pitch / calibrated centre, direction, no collision / NOT TESTED
+10 Tools / get reports commands; queued centre and set complete / NOT TESTED
+11 Emotion / direction and return timing compared with tutorial / NOT TESTED
+12 Noise / speaker/motor intervals masked; usable idle data resumes / NOT TESTED
+13 Dropout / unplug, restart, bad frame and resume preserve gaps / NOT TESTED
+14 Endurance / actual duration, reboot causes, missing intervals / NOT TESTED
+
+Do not tick these from target compilation or synthetic host tests. The user's existing functioning robot is a separate user-reported observation, not proof this replacement firmware has passed these tests.

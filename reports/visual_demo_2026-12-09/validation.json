@@ -1,0 +1,14 @@
+{
+  "report_pages": 8,
+  "main_pages": 6,
+  "minimum_document_font_pt": 10,
+  "chart_font_pt_at_embedded_size": 10,
+  "all_pages_visually_reviewed": true,
+  "recorder_tests_passed": 19,
+  "synthetic_samples": 591000,
+  "synthetic_events": 6920,
+  "production_database_exists": false,
+  "hardware_opened": false,
+  "zip_integrity": "passed",
+  "zip_bytes": 7490447
+}

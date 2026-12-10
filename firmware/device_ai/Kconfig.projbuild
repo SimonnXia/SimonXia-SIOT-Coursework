@@ -1,0 +1,33 @@
+menu "SIOT Device single-board reconstruction"
+config DEVICE_MOTION_ENABLED
+    bool "Enable servo PWM after checking the mechanical centres and clearance"
+    default n
+config DEVICE_YAW_MIN
+    int "Yaw minimum logical angle"
+    range 0 90
+    default 60
+config DEVICE_YAW_MAX
+    int "Yaw maximum logical angle"
+    range 90 180
+    default 120
+config DEVICE_PITCH_MIN
+    int "Pitch minimum logical angle"
+    range 0 90
+    default 60
+config DEVICE_PITCH_MAX
+    int "Pitch maximum logical angle"
+    range 90 180
+    default 120
+config DEVICE_YAW_REVERSED
+    bool "Reverse yaw pulse mapping"
+    default n
+config DEVICE_PITCH_REVERSED
+    bool "Reverse pitch pulse mapping"
+    default n
+config DEVICE_IR_ACTIVE_HIGH
+    bool "IR outputs are active HIGH (default: active LOW)"
+    default n
+config DEVICE_TOUCH_ACTIVE_LOW
+    bool "Touch output active LOW (default: active HIGH, momentary)"
+    default n
+endmenu

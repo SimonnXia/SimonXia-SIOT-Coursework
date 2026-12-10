@@ -1,0 +1,27 @@
+9 December 2026 — visualization and video revision
+
+Format checked: cover + six main pages + one references page; minimum text 10 pt.
+Four charts on main page 5 use an explicitly labelled synthetic seven-day fixture.
+The fixture contains 591,000 samples and 6,920 events; no physical success labels.
+The production recorder database was not seeded or opened for hardware capture.
+The microphone source is the external INMP441 module, never the PC microphone.
+Current scope excludes obsolete light-sensor and multi-board discussions.
+The voice framework is attributed to GitHub open-source Xiaozhi ESP32.
+Necessary third-party electrical/mechanical and tool-interface attribution remains.
+The report describes the implemented code without claiming it ran on the robot.
+
+Outstanding before a substantiated final submission:
+- Genuine recorded module data, actual duration and coverage, or an agreed alternative.
+- Physical validation of the instrumented firmware and independently labelled responses.
+- Accessible public code/data and <=5-minute video URLs on the PDF cover.
+- Simon's own review and adaptation of the text, interpretation and substantive AI attribution.
+
+Video_Outline_Simon_Xia_EN.txt gives a suggested 4:20 presentation, shot list,
+English narration and clear separation of hardware footage from synthetic charts.
+
+Polished revision:
+- Entire main text revised for direct, natural academic English.
+- Daily grouped bars replace overlapping input curves in the report.
+- Idle share is stated separately; non-idle percentages retain the full denominator.
+- Pose figure focuses on ten minutes; HTML supports full-day and hourly views.
+- AI assistance, source attribution, synthetic status and actual evidence limits retained.

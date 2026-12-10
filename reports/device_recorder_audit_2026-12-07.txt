@@ -1,0 +1,32 @@
+SIOT Device Recorder source and software audit, 7 December 2026
+
+Supplied directory contained source and documentation only: no field database, CSV observations or original test suite. Original files were not changed.
+
+Independent checks used a temporary database and a loopback HTTP server. Synthetic fixtures were deleted with that database. JavaScript syntax checks passed for web/app.js and web/capture.js. Browser permissions, microphone/USB acquisition and HTML export were not exercised in a browser. No hardware was connected or flashed.
+
+test_1_empty (__main__.Audit.test_1_empty) ... ok
+test_2_write_export (__main__.Audit.test_2_write_export) ... ok
+test_3_rejection (__main__.Audit.test_3_rejection) ... ok
+test_4_rule (__main__.Audit.test_4_rule) ... ok
+test_5_labels (__main__.Audit.test_5_labels) ... ok
+test_6_grid (__main__.Audit.test_6_grid) ... ok
+test_7_channel_reset (__main__.Audit.test_7_channel_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.764s
+
+OK
+
+Source SHA256:
+b8f478c234280ee0dfaa42c75836f2f4eb26b2f9bfde37881e140b0ec0435e29  BH1750_Only/BH1750_Only.ino
+9fafcd948211c0e83f307d1b3290d2ea7b5f265efd6ce3e8bce09edfb32cb42f  CAPTURE.md
+4a0c153596938cdcd7b3322d93da29517da5a6f81684c2cc263bfcea7acf65c7  README.md
+a59e067a3b51df2862d1fd69a8afaff36b8014be59ee685d0e50ef85ae69f196  Start.command
+d2675ad51c6b0ae7f76be3b296a29f20410811824586fbc2003d86abb9192d85  metrics.py
+220f4f948459256a554a4d17619fb5f8ef4220584dd1c86a79990cc516468f4b  server.py
+3bb5962c603c8a3d350eb747e60d795b49c80aaa25d3aba8ccb4327e41ecbe8e  web/app.js
+18de366dad66c4b560318277bb5282a65a51bda02fffccccbd407339aeada79c  web/capture.js
+1483a2e73a9b93fd4e1b1b9d8d3bd8461a3290ebf1ace1c1729b2833be655989  web/index.html
+d05d8ff0b999811f44b1dc17dc545168faf6accf8fce485fb27948123f3e292d  web/style.css
+
+Report verification: updated PDF and editable DOCX rendered to 8 pages (cover, 6 body, references). All pages visually checked; PDF native text minimum 10 pt and page bounds verified.

@@ -1,0 +1,10 @@
+SIOT Device interaction recorder: a lab instrument for a two-axis expressive robot.
+Palette: paper #F6F8FC, ink #18334B, screen blue #284C97, signal orange #C14B19, valid teal #176B60, trace grey #C3CEDA.
+Type: Avenir Next for interface and headings; system sans fallback. No decorative eyebrow labels.
+Layout: left-aligned connection toolbar; a large two-axis pose sketch beside the live input/state trace; a seven-day coverage strip; a time-series chart; independent observation form and event ledger.
+[ Connection | Start / Stop | download ]
+[ Commanded pose diagram | IR12 IR13 Touch Voice Audio ]
+[ Mon | Tue | Wed | Thu | Fri | Sat | Sun ]
+[ Sound / input time trace                              ]
+[ Independent observation | timestamped event ledger    ]
+Review: removed generic KPI-card hero. The diagram explicitly says commanded pose, because MG90S has no position feedback. Empty state says connect matching telemetry firmware; there is no demo data or simulation page. Left/right names do not hide the wiring conflict. Keyboard focus and mobile stacking are required.

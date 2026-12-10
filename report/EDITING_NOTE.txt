@@ -1,0 +1,1 @@
+The current DOCX preserves the user-edited desktop report and includes subsequent formatting, video metadata and Appendix A HTML screenshots. Do not regenerate it with the historical build_report.py/report_content.py: those predate these edits. The latest format/capture scripts and validation are archived under reports/report_layout_html_2026-12-09.

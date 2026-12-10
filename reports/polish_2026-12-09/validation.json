@@ -1,0 +1,19 @@
+{
+  "report_pages": 8,
+  "main_pages": 6,
+  "minimum_text_pt": 10,
+  "minimum_chart_text_pt": 10,
+  "all_report_pages_reviewed": true,
+  "data_unchanged": true,
+  "hardware_accessed": false,
+  "ai_and_source_attribution_retained": true,
+  "browser": {
+    "errors": [],
+    "mobileOverflow": false,
+    "fullDayPoints": 2840,
+    "focusedHourPoints": 120,
+    "voiceSummary": "Idle: 96.99% of 591,000 samples. Other states below use the same denominator.",
+    "missingDay": "empty",
+    "daySwitch": "passed"
+  }
+}

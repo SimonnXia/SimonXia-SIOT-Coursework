@@ -1,0 +1,17 @@
+Function,GPIO_or_connection,Evidence,Uncertainty
+INMP441 WS,4,Both user diagrams,None in diagram
+INMP441 SCK,5,Both user diagrams,None in diagram
+INMP441 SD,6,Both user diagrams,None in diagram
+INMP441 L/R,GND,Both user diagrams,Verify module silk screen
+MAX98357A DIN,7,Both user diagrams,None in diagram
+MAX98357A BCLK,15,Both user diagrams,None in diagram
+MAX98357A LRC,16,Both user diagrams,None in diagram
+OLED SDA,9,Both user diagrams,SH1106 address 0x3C assumed from source
+OLED SCL,10,Both user diagrams,Mirror orientation requires physical check
+TTP223 SIG,11,Full robot diagram,Active HIGH momentary assumed
+IR channel 12,12,Full robot diagram,Diagram right vs tutorial text left conflict
+IR channel 13,13,Full robot diagram,Diagram left vs tutorial text right conflict
+Yaw servo signal,38,Full diagram and tutorial,Direction centre and mechanical range unverified
+Pitch servo signal,39,Full diagram and tutorial,Direction centre and mechanical range unverified
+Servos power,Separate regulated 5V and common GND,Full robot diagram,Supply and USB backfeed path need inspection
+Other modules power,Diagram 3.3V rail and common GND,Both diagrams,Check regulator jumpers before power

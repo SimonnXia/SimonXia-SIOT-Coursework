@@ -1,0 +1,55 @@
+menu "SIOT robot controller (replacement, not SIOT Device firmware)"
+config SIOT_WIRING_VERIFIED
+    bool "Enable UART and BH1750 after physical wiring review"
+    default n
+config SIOT_SERVO_VERIFIED
+    bool "Enable one servo after pin, power and travel calibration"
+    default n
+config SIOT_FUSION
+    bool "Require recent valid module sound (experimental)"
+    default n
+config SIOT_TX
+    int "UART1 TX"
+    range -1 48
+    default -1
+config SIOT_RX
+    int "UART1 RX"
+    range -1 48
+    default -1
+config SIOT_SDA
+    int "BH1750 SDA"
+    range -1 48
+    default -1
+config SIOT_SCL
+    int "BH1750 SCL"
+    range -1 48
+    default -1
+config SIOT_BH_ADDRESS
+    int "BH1750 I2C address (35=0x23, 92=0x5c)"
+    range 35 92
+    default 35
+config SIOT_SERVO_PIN
+    int "Verified servo GPIO"
+    range -1 48
+    default -1
+config SIOT_SERVO_MIN_US
+    int "Calibrated minimum pulse us"
+    range 500 2500
+    default 1450
+config SIOT_SERVO_CENTER_US
+    int "Calibrated centre pulse us"
+    range 500 2500
+    default 1500
+config SIOT_SERVO_MAX_US
+    int "Calibrated maximum pulse us"
+    range 500 2500
+    default 1550
+config SIOT_SERVO_DELTA_US
+    int "Nod excursion from centre us"
+    range 1 200
+    default 50
+config SIOT_SOUND_THRESHOLD
+    int "Provisional activity threshold dBFS"
+    range -100 0
+    default -45
+endmenu

@@ -1,0 +1,30 @@
+Executing action: all (aliases: build)
+Running ninja in directory /Users/summer/.cache/siot-builds/device-ai-20261209/build
+Executing "ninja all"...
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /Users/summer/.cache/siot-builds/device-ai-20261209/build/bootloader/esp-idf/esptool_py && /Users/summer/.cache/siot-toolchain/tools/python_env/idf5.5_py3.12_env/bin/python /Users/summer/.cache/siot-toolchain/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/summer/.cache/siot-builds/device-ai-20261209/build/bootloader/bootloader.bin
+Bootloader binary size 0x4070 bytes. 0x3f90 bytes (50%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/boards/device-ai/device_ai_board.cc.obj
+[5/10] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/device/runtime.cc.obj
+[6/10] Linking C static library esp-idf/main/libmain.a
+[7/10] Generating esp-idf/esp_system/ld/sections.ld
+[8/10] Linking CXX executable xiaozhi.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.14.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /Users/summer/.cache/siot-builds/device-ai-20261209/build/xiaozhi.bin
+[10/10] cd /Users/summer/.cache/siot-builds/device-ai-20261209/build/esp-idf/esptool_py && /Users/summer/.cache/siot-toolchain/tools/python_env/idf5.5_py3.12_env/bin/python /Users/summer/.cache/siot-toolchain/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/summer/.cache/siot-builds/device-ai-20261209/build/partition_table/partition-table.bin /Users/summer/.cache/siot-builds/device-ai-20261209/build/xiaozhi.bin
+xiaozhi.bin binary size 0x27c3b0 bytes. Smallest app partition is 0x3f0000 bytes. 0x173c50 bytes (37%) free.
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 16MB --flash_freq 80m 0x0 ../../../.cache/siot-builds/device-ai-20261209/build/bootloader/bootloader.bin 0x8000 ../../../.cache/siot-builds/device-ai-20261209/build/partition_table/partition-table.bin 0xd000 ../../../.cache/siot-builds/device-ai-20261209/build/ota_data_initial.bin 0x20000 ../../../.cache/siot-builds/device-ai-20261209/build/xiaozhi.bin 0x800000 ../../../.cache/siot-builds/device-ai-20261209/build/generated_assets.bin
+or from the "/Users/summer/.cache/siot-builds/device-ai-20261209/build" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"

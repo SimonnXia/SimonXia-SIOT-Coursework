@@ -1,0 +1,5 @@
+42021740 t _GLOBAL__sub_I_siot_voice_on_state
+421b16f4 T i2c_master_transmit_receive
+42021474 T siot_voice_on_pcm
+42021434 T siot_voice_on_playback_write
+42021410 T siot_voice_on_state

@@ -1,0 +1,15 @@
+{
+  "pages": 8,
+  "cover_pages": 1,
+  "main_pages": 6,
+  "reference_pages": 1,
+  "minimum_pdf_font_pt": 10.0,
+  "all_pages_visually_reviewed": true,
+  "links_structurally_checked": true,
+  "missing": [
+    "public code/data URL",
+    "video URL",
+    "genuine longitudinal measurements",
+    "physical validation of reconstructed firmware"
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "tool": "xtensa-esp-elf-gdb",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/xtensa-esp-elf-gdb-16.2_20250324-aarch64-apple-darwin21.1.tar.gz",
+    "sha256": "b6d85c0d76d653bb55f9d06b0cd509eab7e99db541c88b8c849c64827e9d74a9",
+    "verified": true
+  },
+  {
+    "tool": "xtensa-esp-elf",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/xtensa-esp-elf-14.2.0_20241119-aarch64-apple-darwin.tar.xz",
+    "sha256": "b9732bb3cdcd6a50420c25eb9a8d90eb1216a0a0a274c8ffd4c2037167b5081f",
+    "verified": true
+  },
+  {
+    "tool": "riscv32-esp-elf",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/riscv32-esp-elf-14.2.0_20241119-aarch64-apple-darwin.tar.xz",
+    "sha256": "b0e54a077c8abd261a588ee96b4079a95218ad9c3124b70ef7275c5de262277d",
+    "verified": true
+  },
+  {
+    "tool": "esp32ulp-elf",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/esp32ulp-elf-2.38_20240113-macos-arm64.tar.gz",
+    "sha256": "e3a4dfea043e2bce8cd00b3a0b260a59249fa61ca5931bf02f18a3d43c18deb4",
+    "verified": true
+  },
+  {
+    "tool": "cmake",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/cmake-3.30.2-macos-universal.tar.gz",
+    "sha256": "c6fdda745f9ce69bca048e91955c7d043ba905d6388a62e0ff52b681ac17183c",
+    "verified": true
+  },
+  {
+    "tool": "openocd-esp32",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/openocd-esp32-macos-arm64-0.12.0-esp32-20250422.tar.gz",
+    "sha256": "2cc39318d52f393233ff1f777871aebe5b97b3fbad29556a238489263401b774",
+    "verified": true
+  },
+  {
+    "tool": "ninja",
+    "path": "/Users/summer/.cache/siot-toolchain/tools/dist/ninja-mac-v1.12.1.zip",
+    "sha256": "89a287444b5b3e98f88a945afa50ce937b8ffd1dcc59c555ad9b1baf855298c9",
+    "verified": true
+  }
+]

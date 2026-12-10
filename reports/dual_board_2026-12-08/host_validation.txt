@@ -1,0 +1,2 @@
+24 host checks passed; synthetic inputs only, no hardware proof
+Recorder contract: 4 synthetic C++ frames decoded; corrupt CRC rejected. No serial or database access.

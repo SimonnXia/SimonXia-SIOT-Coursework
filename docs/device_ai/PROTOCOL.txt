@@ -1,0 +1,20 @@
+WL1 serial contract — reconstruction1
+
+ASCII line: WL1|boot_id|sequence|JSON|CRC32\n
+CRC32: eight hexadecimal digits, standard reflected CRC32 polynomial0xEDB88320, over every byte before the final |. Same result as Python zlib.crc32. boot_id and sequence are nonzero32-bit unsigned integers. Receiver limit4096bytes per line. Non-WL1 console logs are ignored without being stored.
+
+Common JSON fields:
+- type: sample or event
+- uptime_ms: emission time in board monotonic milliseconds; ordered with sequence
+- observed_at_ms: original sample/event observation time; may arrive asynchronously, never later than emission
+
+Sample fields:
+firmware='device-reconstruction-1'; ir12,ir13,touch (debounced boolean); voice_state (native Xiaozhi state); ambient_eligible (boolean); audio_valid (boolean); dbfs (number-120..0 or null); audio_windows; audio_valid_windows; audio_age_ms (number or null); motion_enabled; moving; yaw_command_deg; pitch_command_deg; queue_drops; feature_drops.
+DBFS is non-null only when valid, ambient-eligible and latest window<500ms old. Counts describe windows processed since previous sample; they are not invented one-second PCM blocks.
+
+Event fields:
+event,source; motion lifecycle events additionally carry command_id, requested_at_ms, requested_yaw, requested_pitch and (when applicable) target_yaw,target_pitch.
+Sources: system,ir12,ir13,touch,ir_glance,mcp,mcp_center,emotion,voice_state.
+Motion results say target_commanded_unverified or command_completed_unverified. There is no encoder input and no measured-angle field.
+
+Host receipt timestamps and capture IDs are stored separately. No host-to-device motion command exists in the recorder. Boot IDs are random session markers, not authentication. CRC detects accidental corruption but does not prove the origin of a deliberately forged frame.

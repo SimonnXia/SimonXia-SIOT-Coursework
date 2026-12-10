@@ -1,0 +1,20 @@
+{
+  "firmware/dual_board/common/CMakeLists.txt": "7f4d1301bde3be9b72f96a23f574bc8af6c588fa25430c2199a80188790b7d73",
+  "firmware/dual_board/common/control.hpp": "d79845a71fac1561910b29afe8e747f997fab7a431ae6edeac961a6879b108a0",
+  "firmware/dual_board/common/link.cc": "d5dc26f76afd6e6ff3e6a23caf4f0b18e197007d6eee7260e53d3dba5d5577c2",
+  "firmware/dual_board/common/link.hpp": "ec5d9108bc58b504f2cfc659c2e88f06d1f19c25f2b8aa566a65d04e03061e5f",
+  "firmware/dual_board/common/wire.hpp": "b3b8431767ade2486b6f436620b01d3aa09dc98981291286fff2e5505d880eea",
+  "firmware/dual_board/docs/HARDWARE_ACCEPTANCE.md": "6638ab11a47366c1597f0b4465d30375c5d564f9b19e632667d5fdb98f1401df",
+  "firmware/dual_board/docs/START_HERE.zh-CN.md": "28ac439f119545cb419997aee114c3ea36aefdd677d12669518c2a3b2514f49f",
+  "firmware/dual_board/robot/CMakeLists.txt": "22d54438776002455dd21adca89fe5d36dff3a4647373c2c07b7b00f73c4b296",
+  "firmware/dual_board/robot/main/CMakeLists.txt": "753455dc139101e5cc63da5a6a650bc4a5cb7b41ec57a23fb362194e07dd932e",
+  "firmware/dual_board/robot/main/Kconfig.projbuild": "d16af0301dab59c41af5945f4837534750f574f74832177f8d4aaa0b3a1c3e91",
+  "firmware/dual_board/robot/main/robot.cc": "1bb4a77a7c9659cfbbf577deafdf8bea685d995a94d26e1389efed1a90616278",
+  "firmware/dual_board/robot/sdkconfig.defaults": "191bbd9f8da2cc72221795e622ba5df047e8d792f9d47708cd548c6ed1a5435a",
+  "firmware/dual_board/tests/check_recorder_contract.py": "28a758398ad874777c4ed9b9047caec9f27959666d2044a2cf45cb8193efd409",
+  "firmware/dual_board/tests/test_control.cc": "5ece7569f915f06fa2618f896f349401b1a051652c0f4d2965e01411f9352776",
+  "firmware/dual_board/voice/Kconfig.projbuild": "5609226f8aac6329af1c10783e66665cd2c9f140ef7099fa011e26962f70ed1b",
+  "firmware/dual_board/voice/bridge.cc": "c9ef575449bb2c6a413b151df8e42a0fb9b3c38204bd8a4d7ceab53572b7fe96",
+  "firmware/dual_board/voice/low_light.ogg": "c1bbdfef7dc1442325ac6d3985db6353d05554d936139fc1018ad22e02317942",
+  "firmware/dual_board/voice/prompt.h": "b6ea9d098381da51ed0d70ca46b150f3c4f32c5676f28a30d47d1df2935a16c0"
+}

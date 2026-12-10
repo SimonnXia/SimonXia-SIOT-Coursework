@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-09",
+  "source": "user supplied Xiaozhi2.1.0 + attributed public tutorial and wiring",
+  "architecture": "single ESP32-S3",
+  "bh1750": false,
+  "computer_microphone": false,
+  "host_core_groups_passed": 9,
+  "recorder_tests_passed": 18,
+  "browser_flows_passed": true,
+  "capacity_test": {
+    "evidence": "SYNTHETIC CAPACITY TEST ONLY; temporary DB deleted",
+    "rows": 604800,
+    "insert_seconds": 3.882,
+    "dashboard_seconds": 2.893,
+    "database_bytes": 648593408,
+    "returned_samples": 604797,
+    "minute_bins": 204
+  },
+  "target_builds": {
+    "bench_pwm_disabled": {
+      "target_build": true,
+      "motion_enabled": false,
+      "hardware_tested": false,
+      "flashed": false,
+      "app_bytes": 2606000,
+      "sha256": "6d1808aa631ddeaf9c3f38638b1d6083abea437f6a87176e9a86632bc7a74047"
+    },
+    "motion_enabled_limits_60_120": {
+      "target_build": true,
+      "motion_enabled": true,
+      "hardware_tested": false,
+      "flashed": false,
+      "app_bytes": 2612448,
+      "sha256": "ff8a68f1d551c26e5aa63f478763065f27930ef36fc79dd31ed95b6282327251"
+    }
+  },
+  "strong_audio_hooks_verified": true,
+  "hardware_tested": false,
+  "flashed": false,
+  "field_data_supplied": false
+}

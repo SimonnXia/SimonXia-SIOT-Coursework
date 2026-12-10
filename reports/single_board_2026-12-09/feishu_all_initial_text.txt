@@ -1,0 +1,70 @@
+ACPEdr4Agop8yMxfT9kcdq6pnUf 母对母10cm：接开发板
+Ad30dxx0xoIqACxMWZBcowvbnnc M3*6数量4-显示器位置
+AsDcdr6qEo57XexocxccnkwEnId 1
+BcY9d7RBUokla0xH3tTcg16XnFg 3.3-5V、2-30cm检测距离可调
+Cm0sdn9mIodQhwxBrq9c67p2nWg 0-180度 金属齿
+Cq5hdNDXhokYGrxt1M0cfIaVn7d 按照下面的流程组装，小白也能轻松制作属于自己的设备机器人。有问题详见 四、问题答疑
+CxrydBAcjoz4WextR77cBL4EnYg 红2黑3白1蓝2绿1黄2
+DF8vdJf18oS5aUxO0Yjcwe7xnjg 一、项目说明
+DgVOdN6SdoR9VGxRhrLcmQEKn4f 红1黑1
+E4ModwkucooEl3xwhFvcKOmYnoc 可以多买几条备用
+EMz7dHfzUoiNsexT6bacBBianyf 平头螺丝
+EN5edwDbBogCeaxjBLmc0KsYnje 可以购买M2M2.5M3套装
+EaaddKh3mo8Iejx9LYdcAOyXnJf 金手指高温胶带
+Ei2RdXT1KoD6Ndx4kxMccrz5nZe M2*8数量1-舵机支架位置
+EmgbdpfmJozpqLxxklScZL5znng 基础版本材料
+EosCdRqzMoAJfsxts8vc4h53n1e 1
+FBdudQnTRoxAz2xWfXsc0dRunqb 配件
+Fc6bdsBjUoIePuxt247cqRXDnIb 多路DC电源模块+电源适配器
+G10rdumVHo6GKrxX6CkckKgBnBb 红外循迹/避障模块 
+GF96dpXTZokULQxjaW2c3dwXnHL 3Pin、已焊排针版
+GliKdKDJLoZUv9xXbBtcPBFMnge 公对母10cm ：接舵机
+Gqh0dSXKgopDwVxPf9wcNUrnnCc 套
+HkRJdARbKoNrPxxAADxcWtuHnag 红2黑2黄2
+ITWudosQHoItmHxsue2csrGtn0d M3*4数量4-电源位置
+IdHbdJaEKojorLx5Q7wcEe4PnRJ 1.3 寸OLED液晶屏幕
+Iwevdbf41okIj3xyG9bcbcHante https://m.tb.cn/h.jPBOOAh?tk=zk6j6Ucj90e
+JF1NdQqKQoKuQRxO7OGcfqWsnhb 或闲鱼：小安三维
+JNDudJjBMox7DrxdOTNcKdLHnXd 已焊接引脚
+JusHdJTv4oILOcxuc5vc8pDynTf MW基础版地址
+['link', 'https%3A%2F%2Fmakerworld.com.cn%2Fzh%2Fmodels%2F3099857-zhuo-mian-meng-wu-wa-leng-esp32biao-qing-ji-qi-ren%23profileId-3650017']
+KBgiduQoMoagFvxlgOgc384SnWh 数量
+KblLdou32onzHgx4ETScM96Jn9e 母对母10cm：接模块
+Kp7kd81hWo7BBMxtth3cFVdXnRc 材料包、3D打印、定制咨询可找小匠
+KrzBdMXy8ozbzExqqkEcBZhynzh 1
+KzVTdO7ZOooRAoxtgtccQpO7nih （注意要平头螺丝的）
+LbzxdipidoPD4cxc9Ovcc2uanzf 1
+MSAgdo6Rco08IixlCRycdMrlnjf M2.5*8数量1-舵机连接
+MwKzd4BR0owQBnxC9bvcl42NnOc 可以多买几条备用
+N5RIdoGcxoDri2xf4s5co1Zmn2f M2*4数量10-底座和戳摸位置
+NI4Xdcaqaou6uqxFvPlc9UGDnSe 1
+Nycbdmx8uoeCjwxhDGUcrt26nHd 1、DIY成果（展示抖音部分成品）
+OLsNdYcbQoWTQqx1Oooc0EWXn3d 语音部分的可用普通杜邦线
+ObBbdozF1ogfZ7xtKIec4IIKnye 图片
+OpqodJBo4oROIfxO8tUcxvzvn5f 设备机器人复刻笔记（3D打印版）
+OziadSxwdo9JlOx0aDfc9xxonPM 不想一个个买材料？那就找小匠！
+QOgvdKHkjoVu69xqfCDc4fSLn3J 母对母20cm：接模块
+QhVTdUgyIo6YFexuspHcBRlSnUf 蓝色，白色都可以，自己喜欢就行
+QpzfdvBwNopnmuxdLAPchjdUn5b 有问题可以抖音搜“哩小伍的手搓之路”博主，加群交流。视频演示：https://v.douyin.com/04Cu9LrVf9w/
+SA1vdOT0QofyPbx3NLBc2ZYNnTe 3.3v/5v输出，最大3A电流负载
+SFyLdgYAgoSRlqx7Y6ocfewfnVh 双击下面图片放大，打开手机淘宝扫码查看
+SQdLddOfFotR0Ex3od2cu4Lun3d 外壳打印1套
+SSbOdVmyyojqzyxExxAcpYyxnyd 螺丝孔有误差，可以稍微用螺丝刀扩下孔
+SuhSdZIPUoUnqKxrbpecLLkqnpd 5-12mm宽
+T3HPdqWiDoOTmLxaO6gcwkhPnDh 红4黑4白1蓝1绿2黄1
+T5TGdcC9Aog5JixhV5McH0SNnVe 或者购买自攻螺丝
+T7ffdbzcFoRU9IxUz80ctxlmnae 硅胶杜邦线
+TL7Odr7AWo3NCDxJjGvcAnlvn2f 2
+TPuTdrkBfoUT1WxJ4rRcoim6nrc 备注
+TU5tdkCBUorjhgxoWv6c2A0anSf 杜邦线
+TgRldCXGmoQ5K9xgRRMcvvEDnZb 3D打印外壳
+TjRbdcI4ioRLgKx14HYcfNdKnkb M2*6数量4-身体位置
+UgG9dJG3toiKMTxzpKJcYiZHnte  GND开头四针版、1.3寸SH1106驱动、已焊排针 、定位孔为圆孔
+V2eqdDxoOo3JFVxnWrJczfYBnbf MG90S金属齿舵机 
+VKsKdTZbaoCuRTxAtlJcF8Q1nzh TTP223电容触摸模块
+VYhndENtco22LGxZOJicpOc3nkg AI语音版本材料（增加）
+WBKOdKCJhoXdLAxlATjcEuzOngb ESP32 S3 开发板 N16R8
+WuGudgJfUosSuzxYR3jcO8nfnWd 2、材料与工具清单（仅供参考）
+XU1fdCyd0oDtWGxhghWcXOFyn7b 1
+YerPdlE6Eo7Dzux2UIfcYvyInfb 2
+Z42zdO5Boog1mpxVILucwK2MnUc 规格

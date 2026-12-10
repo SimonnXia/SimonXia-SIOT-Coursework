@@ -1,0 +1,146 @@
+[
+  {
+    "start": 0,
+    "end": 12,
+    "section": "Purpose and overall view",
+    "picture": "Use the existing orbit shot. Begin with the assembled robot; add the title, Simon Xia, CID 02580219 and DESE71003. Keep the orbit short rather than showing a full slow revolution.",
+    "narration": "I’m Simon Xia. This is my desktop robot, built to support interaction through voice, touch and infrared sensing.",
+    "label": "Recorded prototype footage",
+    "narration_words": 18
+  },
+  {
+    "start": 12,
+    "end": 30,
+    "section": "Touch: outside and inside",
+    "picture": "First show touching the assembled head. Cut to the head-cover-off clip and direct contact with the touch module. Insert the touch-module photograph for about 3 seconds, with a small TTP223 label. Do not replay the same response repeatedly.",
+    "narration": "Touch provides a direct user input. Removing the head cover reveals the touch module behind that interaction.",
+    "label": "Touch input / TTP223 module",
+    "narration_words": 17
+  },
+  {
+    "start": 30,
+    "end": 55,
+    "section": "Time and weather dialogue",
+    "picture": "Show one clear time question and response, then a short weather exchange. Keep the original robot audio. Speak the introduction before the dialogue, not over it. Remove waiting time with a visible cut; do not alter the meaning of an answer.",
+    "narration": "The voice assistant uses the GitHub open-source Xiaozhi ESP32 framework. These examples show short exchanges about the time and weather.",
+    "label": "Voice framework: Xiaozhi ESP32 / github.com/78/xiaozhi-esp32",
+    "narration_words": 21
+  },
+  {
+    "start": 55,
+    "end": 73,
+    "section": "Head movement in two visible states",
+    "picture": "Put the active-state head-shake clip first and the resting-state clip second, around 7–8 seconds each. Label the visible display states. Do not label the latter ESP32 deep sleep or imply power consumption was measured.",
+    "narration": "Here the head moves with an active expression, followed by movement with a resting expression. These clips show the visible behaviour in each state.",
+    "label": "Active display / Resting display",
+    "narration_words": 24
+  },
+  {
+    "start": 73,
+    "end": 91,
+    "section": "Two infrared inputs",
+    "picture": "Show one side’s IR detection clip, then the other. Keep the stimulus and sensor visible together. Use Side A / Side B unless GPIO-to-physical-side mapping has been checked; do not infer the mapping from the contradictory drawings.",
+    "narration": "The two side-mounted infrared modules provide separate trigger inputs. They detect changes at their digital outputs; they do not measure distance or establish that a person is present.",
+    "label": "Infrared input A / Infrared input B",
+    "narration_words": 29
+  },
+  {
+    "start": 91,
+    "end": 108,
+    "section": "Microphone, speaker and display",
+    "picture": "Use the INMP441 microphone photograph for about 6 seconds, speaker photograph for 5 seconds and display photograph for 6 seconds. Add one short label to each. The touch photograph already appears at 0:12–0:30.",
+    "narration": "The INMP441 microphone captures audio. The speaker provides spoken output, while the display shows the robot’s expression. The microphone is a hardware module, not the computer’s microphone.",
+    "label": "INMP441: audio input / Speaker: audio output / OLED: visual feedback",
+    "narration_words": 27
+  },
+  {
+    "start": 108,
+    "end": 125,
+    "section": "Servos, controller and power",
+    "picture": "Use the two-servo demonstration for 8 seconds, then the ESP32 and power-module video for 9 seconds. Point out the yaw and pitch functions only where the mechanism or clip supports the mapping.",
+    "narration": "Two servos move the head in yaw and pitch. The ESP32-S3 handles control, with a separate supply for the servos.",
+    "label": "Yaw / Pitch / ESP32-S3 / Servo power",
+    "narration_words": 21
+  },
+  {
+    "start": 125,
+    "end": 138,
+    "section": "Transition to the recording software",
+    "picture": "Open output/demo/SIOT Device_Seven_Day_Demo.html. Show its provenance banner and Robot signals / Commanded pose section. Add a transition card: Separate software demonstration. Do not present the dashboard as a live trace of the preceding footage.",
+    "narration": "The next section is a separate software demonstration. These generated records illustrate the dashboard; they were not captured from the clips just shown.",
+    "label": "Synthetic demonstration — not hardware measurements",
+    "narration_words": 23
+  },
+  {
+    "start": 138,
+    "end": 152,
+    "section": "Coverage and missing time",
+    "picture": "Show Last seven days and the quality line. Click 5 Dec (2026-12-05), then show the daily Sound and input activity plot with the 16:00–17:30 gap. Do not interpret the shorter day as an observed power failure: it is a deliberate fixture gap. Restore 8 Dec before recording later segments.",
+    "narration": "This panel reports how much of the time window contains samples. Selecting a day reveals missing periods, which remain empty rather than being filled in.",
+    "label": "Coverage uses received samples; gaps remain empty",
+    "narration_words": 25
+  },
+  {
+    "start": 152,
+    "end": 168,
+    "section": "Relative sound level",
+    "picture": "Frame Seven-day relative sound level. Pause over one data point for its tooltip. Keep the horizontal time axis and vertical dBFS axis visible. Use a hard cut to this section rather than a long scroll.",
+    "narration": "The sound chart shows hourly means of valid microphone-level features. The units are relative dBFS, not calibrated sound pressure. Here, the pattern is generated for the demonstration.",
+    "label": "Hourly mean of valid dBFS snapshots",
+    "narration_words": 28
+  },
+  {
+    "start": 168,
+    "end": 183,
+    "section": "Digital inputs",
+    "picture": "Frame Digital input activity so all three separate tracks and dates are visible. Move the cursor once from IR GPIO12 to IR GPIO13 and Touch. Do not point at a peak and claim a real person approached.",
+    "narration": "These tracks separate the two infrared inputs and touch. Each value is the fraction of received samples that was active during that hour, not a detection-accuracy score.",
+    "label": "IR GPIO12 / IR GPIO13 / Touch; hourly active-sample fraction",
+    "narration_words": 28
+  },
+  {
+    "start": 183,
+    "end": 198,
+    "section": "Voice states",
+    "picture": "Frame Voice states including the Idle summary above the bars. Keep the bar values visible. Point briefly to listening, speaking and connecting; do not rename connecting as thinking.",
+    "narration": "Idle is listed separately so the other voice states are easier to compare. Every percentage still uses all received samples. These shares are not measured conversation durations.",
+    "label": "Native software states; share of all received samples",
+    "narration_words": 27
+  },
+  {
+    "start": 198,
+    "end": 213,
+    "section": "Inputs versus commands",
+    "picture": "Frame Input and action events. Indicate the green input-edge bars first, then the orange command-start bars. A bar counts events rather than seconds. Do not calculate physical success from these two groups.",
+    "narration": "Green bars count input events. Orange bars count started motion commands. The distinction matters: the software issuing a command does not prove that the mechanism completed the movement.",
+    "label": "Input events ≠ measured physical responses",
+    "narration_words": 28
+  },
+  {
+    "start": 213,
+    "end": 231,
+    "section": "Inspect commanded movement",
+    "picture": "Use 8 Dec. Frame Commanded pose for selected day and the Time range selector. Change Full day to 18:00–19:00. Pause over a point; then indicate a vertical range mark. Keep the blue/yaw and orange/pitch explanation visible. This is a view of minute summaries, not raw high-speed servo samples.",
+    "narration": "I can focus on one hour to inspect the motion commands. The lines show minute means, and the vertical marks show the range within each minute. These are commanded angles, not measured servo positions.",
+    "label": "Blue: yaw / Orange: pitch / Mean and range; no position feedback",
+    "narration_words": 34
+  },
+  {
+    "start": 231,
+    "end": 247,
+    "section": "Event trace and backend",
+    "picture": "Frame Interaction events for 8 Dec. The latest rows include command 822: command_started, target_commanded_unverified and command_completed_unverified. Point to the shared Command ID, Source and Received columns. Overlay a short pipeline: ESP32 → USB → Python validation → SQLite → HTML / CSV. Optionally insert a 2-second view of the Synthetic sample CSV and Synthetic event CSV links at the top; offline footer export buttons are hidden.",
+    "narration": "In the recording software, Python validates incoming frames before storing them in SQLite. Timestamps and command IDs connect events in the log. The HTML displays summaries, while CSV preserves detailed records.",
+    "label": "Backend: validate → store → summarise → export",
+    "narration_words": 31
+  },
+  {
+    "start": 247,
+    "end": 260,
+    "section": "Conclusion and credits",
+    "picture": "Return to the assembled robot for 5 seconds, then hold a readable credit card for 8 seconds. Include Simon Xia, 02580219, Xiaozhi GitHub, design-source attribution via report reference [3], and ChatGPT/Codex assistance. Add only verified public code/data/video URLs.",
+    "narration": "This prototype brings together voice, touch and infrared input. Next, genuine recordings will test response reliability. Sources and AI assistance are credited in the report.",
+    "label": "Next: genuine recording and physical-response checks",
+    "narration_words": 25
+  }
+]

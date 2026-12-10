@@ -1,0 +1,11 @@
+42023c14 t _GLOBAL__sub_I_siot_voice_on_state
+420232c0 t (anonymous namespace)::worker(void*)
+420247f4 T dual::Link::run()
+42022b40 t std::_Function_handler<void (), (anonymous namespace)::worker(void*)::{lambda()#1}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+42022fa0 t std::_Function_handler<void (), (anonymous namespace)::worker(void*)::{lambda()#1}>::_M_invoke(std::_Any_data const&)
+3c1e8b38 d typeinfo for (anonymous namespace)::worker(void*)::{lambda()#1}
+3c1e8b40 d typeinfo name for (anonymous namespace)::worker(void*)::{lambda()#1}
+421b51f0 T i2c_master_transmit_receive
+420230e0 T siot_voice_on_pcm
+42022f20 T siot_voice_on_playback_write
+42022efc T siot_voice_on_state

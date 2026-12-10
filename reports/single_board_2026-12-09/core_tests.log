@@ -1,0 +1,9 @@
+PASS debounce rejects bounce and emits one edge
+PASS slew limit and no overshoot
+PASS calibrated bounds
+PASS documented emotion recognition
+PASS standard CRC32 vector
+PASS DC removal
+PASS known sine RMS
+PASS clipping and context masks
+PASS discontinuous windows reset

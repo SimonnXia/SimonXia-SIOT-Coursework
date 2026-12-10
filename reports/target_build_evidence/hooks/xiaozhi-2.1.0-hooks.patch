@@ -1,0 +1,178 @@
+--- a/main/application.cc
++++ b/main/application.cc
+@@ -1,4 +1,7 @@
+ #include "application.h"
++#if CONFIG_SIOT_VOICE_HOOKS
++#include "siot/voice_hooks.h"
++#endif
+ #include "board.h"
+ #include "display.h"
+ #include "system_info.h"
+@@ -55,7 +58,16 @@
+ }
+ 
+ bool Application::SetDeviceState(DeviceState state) {
+-    return state_machine_.TransitionTo(state);
++#if CONFIG_SIOT_VOICE_HOOKS
++    const DeviceState before = state_machine_.GetState();
++#endif
++    const bool accepted = state_machine_.TransitionTo(state);
++#if CONFIG_SIOT_VOICE_HOOKS
++    if (accepted && before != state) {
++        siot_voice_on_state(DeviceStateMachine::GetStateName(state), esp_timer_get_time());
++    }
++#endif
++    return accepted;
+ }
+ 
+ void Application::Initialize() {
+--- a/main/audio/audio_codec.h
++++ b/main/audio/audio_codec.h
+@@ -5,6 +5,7 @@
+ #include <freertos/event_groups.h>
+ #include <driver/i2s_std.h>
+ 
++#include <sdkconfig.h>
+ #include <vector>
+ #include <string>
+ #include <functional>
+@@ -28,6 +29,11 @@
+     virtual bool InputData(std::vector<int16_t>& data);
+     virtual void Start();
+ 
++#if CONFIG_SIOT_VOICE_HOOKS
++    // Observed only by the sole audio-input task. A derived InputData override
++    // must implement its own read-length contract before using this observer.
++    bool siot_input_complete() const { return siot_input_complete_; }
++#endif
+     inline bool duplex() const { return duplex_; }
+     inline bool input_reference() const { return input_reference_; }
+     inline int input_sample_rate() const { return input_sample_rate_; }
+@@ -54,6 +60,11 @@
+     int output_volume_ = 70;
+     float input_gain_ = 0.0;
+ 
++#if CONFIG_SIOT_VOICE_HOOKS
++private:
++    bool siot_input_complete_ = false;
++protected:
++#endif
+     virtual int Read(int16_t* dest, int samples) = 0;
+     virtual int Write(const int16_t* data, int samples) = 0;
+ };
+--- a/main/audio/audio_codec.cc
++++ b/main/audio/audio_codec.cc
+@@ -20,6 +20,11 @@
+ 
+ bool AudioCodec::InputData(std::vector<int16_t>& data) {
+     int samples = Read(data.data(), data.size());
++#if CONFIG_SIOT_VOICE_HOOKS
++    // Preserve the vendor conversation behavior, but never call an incomplete
++    // read a full research window. Do not pad or resize the AFE input here.
++    siot_input_complete_ = samples > 0 && static_cast<size_t>(samples) == data.size();
++#endif
+     if (samples > 0) {
+         return true;
+     }
+--- a/main/audio/audio_service.cc
++++ b/main/audio/audio_service.cc
+@@ -1,4 +1,7 @@
+ #include "audio_service.h"
++#if CONFIG_SIOT_VOICE_HOOKS
++#include "siot/voice_hooks.h"
++#endif
+ #include <esp_log.h>
+ #include <cstring>
+ 
+@@ -172,6 +175,15 @@
+         }
+     }
+ 
++#if CONFIG_SIOT_VOICE_HOOKS
++    // Only observe complete codec reads; short reads become missing windows.
++    // This hook is after resampling and does not change the vendor audio path.
++    if (codec_->siot_input_complete()) {
++        siot_voice_on_pcm(data.data(), data.size(), codec_->input_channels(),
++                          sample_rate, esp_timer_get_time());
++    }
++#endif
++
+     /* Update the last input time */
+     last_input_time_ = std::chrono::steady_clock::now();
+     debug_statistics_.input_count++;
+@@ -274,7 +286,13 @@
+             esp_timer_start_periodic(audio_power_timer_, AUDIO_POWER_CHECK_INTERVAL_MS * 1000);
+             codec_->EnableOutput(true);
+         }
++#if CONFIG_SIOT_VOICE_HOOKS
++        siot_voice_on_playback_write(1, esp_timer_get_time());
++#endif
+         codec_->OutputData(task->pcm);
++#if CONFIG_SIOT_VOICE_HOOKS
++        siot_voice_on_playback_write(0, esp_timer_get_time());
++#endif
+ 
+         /* Update the last output time */
+         last_output_time_ = std::chrono::steady_clock::now();
+--- a/main/Kconfig.projbuild
++++ b/main/Kconfig.projbuild
+@@ -1,4 +1,14 @@
+ menu "Xiaozhi Assistant"
++
++config SIOT_VOICE_HOOKS
++    bool "Enable local SIoT observation hooks (no transport by default)"
++    depends on BOARD_TYPE_BREAD_COMPACT_WIFI && !USE_ACOUSTIC_WIFI_PROVISIONING
++    default n
++    help
++        Adds bounded local callback sites for state, microphone PCM and playback.
++        Default callbacks do nothing. Does not add UART, actions or data recording.
++        Scoped to the 16 kHz bread-compact-wifi codec and its single input task.
++        Acoustic Wi-Fi provisioning uses another reader and must stay disabled.
+ 
+ config OTA_URL
+     string "Default OTA URL"
+--- a/main/CMakeLists.txt
++++ b/main/CMakeLists.txt
+@@ -39,6 +39,10 @@
+             )
+ 
+ set(INCLUDE_DIRS "." "display" "display/lvgl_display" "display/lvgl_display/jpg" "audio" "protocols")
++
++if(CONFIG_SIOT_VOICE_HOOKS)
++    list(APPEND SOURCES "siot/voice_hooks.cc")
++endif()
+ 
+ # Add board common files
+ file(GLOB BOARD_COMMON_SOURCES ${CMAKE_CURRENT_SOURCE_DIR}/boards/common/*.cc)
+--- /dev/null
++++ b/main/siot/voice_hooks.cc
+@@ -0,0 +1,6 @@
++#include "voice_hooks.h"
++extern "C" {
++__attribute__((weak)) void siot_voice_on_state(const char*, int64_t) {}
++__attribute__((weak)) void siot_voice_on_pcm(const int16_t*, size_t, int, int, int64_t) {}
++__attribute__((weak)) void siot_voice_on_playback_write(int, int64_t) {}
++}
+--- /dev/null
++++ b/main/siot/voice_hooks.h
+@@ -0,0 +1,20 @@
++#ifndef SIOT_VOICE_HOOKS_H
++#define SIOT_VOICE_HOOKS_H
++#include <stddef.h>
++#include <stdint.h>
++#ifdef __cplusplus
++extern "C" {
++#endif
++// Weak, no-op defaults. Replace using strong definitions in an added source file.
++// All calls are task-context, never ISR. Implementations must be bounded/nonblocking.
++void siot_voice_on_state(const char* state_name, int64_t now_us);
++// Borrowed PCM view. Read locally during this call only; never store this pointer.
++// channels == 2 uses interleaved MIC,reference in this source version.
++void siot_voice_on_pcm(const int16_t* pcm, size_t scalar_samples,
++                       int channels, int sample_rate, int64_t capture_end_us);
++// Brackets a codec write, NOT the precise acoustic start/stop. Apply a holdoff.
++void siot_voice_on_playback_write(int active, int64_t now_us);
++#ifdef __cplusplus
++}
++#endif
++#endif

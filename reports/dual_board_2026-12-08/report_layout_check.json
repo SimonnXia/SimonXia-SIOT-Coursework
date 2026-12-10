@@ -1,0 +1,40 @@
+{
+  "pages": 8,
+  "main_text_pages": 6,
+  "rendered_pages_visually_reviewed": 8,
+  "checks": [
+    {
+      "page": 1,
+      "minimum_text_font_pt": 10.000000000000004
+    },
+    {
+      "page": 2,
+      "minimum_text_font_pt": 10.0
+    },
+    {
+      "page": 3,
+      "minimum_text_font_pt": 10.0
+    },
+    {
+      "page": 4,
+      "minimum_text_font_pt": 10.0
+    },
+    {
+      "page": 5,
+      "minimum_text_font_pt": 10.0
+    },
+    {
+      "page": 6,
+      "minimum_text_font_pt": 10.0
+    },
+    {
+      "page": 7,
+      "minimum_text_font_pt": 10.0
+    },
+    {
+      "page": 8,
+      "minimum_text_font_pt": 10.000000000000004
+    }
+  ],
+  "limitations": "Code/data/video URLs and genuine field evidence remain missing."
+}

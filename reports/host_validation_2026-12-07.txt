@@ -1,0 +1,27 @@
+HOST ONLY: native compiler, synthetic inputs, temporary pseudo-terminal; no hardware ports.
+Compiler version:
+Apple clang version 16.0.0 (clang-1600.0.26.3)
+Target: arm64-apple-darwin23.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+Compile W1 protocol tests (ASan/UBSan):
+Compile audio feature tests (ASan/UBSan):
+Run synthetic audio feature tests:
+PASS: silence, DC removal, sine dBFS, MIC stride, clipping, invalid inputs
+Compile default voice hook translation unit (host only):
+Run Python, C++ interoperability and pseudo-terminal integration tests:
+test_fragmented_serial_to_database_and_csv (test_capture_pty.PseudoSerialTests.test_fragmented_serial_to_database_and_csv) ... ok
+test_capture_cli_counts_failures (test_tools.WireTests.test_capture_cli_counts_failures) ... ok
+test_chunk_and_overflow_recovery (test_tools.WireTests.test_chunk_and_overflow_recovery) ... ok
+test_conflicting_identity_preserves_original (test_tools.WireTests.test_conflicting_identity_preserves_original) ... ok
+test_cpp_python_vector (test_tools.WireTests.test_cpp_python_vector) ... ok
+test_database_dedup_and_provenance (test_tools.WireTests.test_database_dedup_and_provenance) ... ok
+test_malformed (test_tools.WireTests.test_malformed) ... ok
+test_privacy_and_quality_schema (test_tools.WireTests.test_privacy_and_quality_schema) ... ok
+test_truncated_final_frame (test_tools.WireTests.test_truncated_final_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.754s
+
+OK
+HOST ONLY PASS: W1 + audio features + weak hook compilation + synthetic capture tests; ESP32 firmware and hardware NOT tested.

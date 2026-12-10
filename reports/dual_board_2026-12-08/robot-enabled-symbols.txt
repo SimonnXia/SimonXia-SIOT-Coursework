@@ -1,0 +1,4 @@
+4200e27c T dual::Link::run()
+4202c550 T i2c_master_transmit
+42013ce0 T ledc_set_duty
+420138fc T ledc_set_duty_with_hpoint

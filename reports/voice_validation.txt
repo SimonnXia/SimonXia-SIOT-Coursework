@@ -1,0 +1,12 @@
+历史主机验证记录。后续综合主机验证见 host_validation_2026-12-07.txt；后续ESP32目标编译见 target_build_2026-12-07.md。本文件的“未进行目标编译”仅描述早前这次检查。
+
+git apply --check exact vendor copy: PASS
+
+HOST compilation: 0
+
+PASS: silence, DC removal, sine dBFS, MIC stride, clipping, invalid inputs
+
+HOST weak hooks translation unit: PASS
+
+No ESP-IDF target build or hardware flash/test was performed. Hook callbacks are default no-ops.
+Final check: regenerated opt-in patch passed git apply --check; added supplied codec negative-rail (-32767) clipping regression and reran sanitized HOST test: PASS.

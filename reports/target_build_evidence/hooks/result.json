@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-12-07T03:12:31.284606+00:00",
+  "variant": "hooks",
+  "oled_build_assumption": "ssd1306-128x32",
+  "target": "esp32s3",
+  "source_version": "2.1.0",
+  "memory_build_assumption": "vendor ESP32-S3 defaults: 16MB flash, octal PSRAM",
+  "hooks_patch_sha256": "dd091d83f33c23e88435aec6532e23f46f8a20eeda92330846beac30885cb791",
+  "source_manifest_sha256": "5c46d7180ec2488c0f8ce7a6eb787829a885cc3e14e5d3ad806b8d2e64131177",
+  "build_command_argv": [
+    "/Users/summer/.cache/siot-toolchain/esp-idf-v5.5/tools/idf.py",
+    "-DIDF_TARGET=esp32s3",
+    "-DSDKCONFIG_DEFAULTS=sdkconfig.defaults;siot.defaults",
+    "-DBOARD_TYPE=bread-compact-wifi",
+    "-DBOARD_NAME=bread-compact-wifi",
+    "build"
+  ],
+  "status": "target_build_passed",
+  "hardware_tested": false,
+  "flashed": false,
+  "note": "No UART or strong hooks. Wake detector remains vendor default; button-only continuous ambient capture is not implemented.",
+  "build_started_utc": "2026-12-07T03:24:40.700739+00:00",
+  "idf_version": "ESP-IDF v5.5",
+  "idf_commit": "8c750b088c7cd857d079c0eeb495da199b359461",
+  "siot_defaults_sha256": "8173e1367a2870574b7792ebb8bc8253b69f8faa8b001f5b192aa7a3c90f558e",
+  "finished_utc": "2026-12-07T03:29:15.116936+00:00",
+  "configuration_mismatches": [],
+  "artifacts_sha256": {
+    "sdkconfig": "791e5711cb7fae25407e7acc467386d7e032b75b7039d11d0de1367df04131bd",
+    "dependencies.lock": "24a3c3fdfc26723a015c9afcc5253aa064530a7aa117471144bccb6a17d485fc",
+    "siot.defaults": "8173e1367a2870574b7792ebb8bc8253b69f8faa8b001f5b192aa7a3c90f558e",
+    "build/xiaozhi.bin": "fa387116ea4d5e6a80d9bc74abb08c7b3bf9cff6806a3ca57c091840e510eb8a",
+    "build/generated_assets.bin": "cec5b7a2b895011457284a697037077f8ceaa2b37875452824e783cc99cddb74",
+    "build/ota_data_initial.bin": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f",
+    "build/partition_table/partition-table.bin": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5",
+    "build/bootloader/bootloader.bin": "b5aad117fef3a0722987c97f9dc99310780877834c7f18461effa8402781c15e",
+    "build/CMakeFiles/3.30.2/CMakeDetermineCompilerABI_CXX.bin": "bb893fae3d55268f4507c138998e9a73296dfb5876556daa8827ff7f4f8a41c4",
+    "build/CMakeFiles/3.30.2/CMakeDetermineCompilerABI_C.bin": "280424467fff87b40add1d4e48f3df66bdbfa05b3a55e7505e0f8bd3c4889b8a",
+    "build/bootloader/CMakeFiles/3.30.2/CMakeDetermineCompilerABI_CXX.bin": "bb893fae3d55268f4507c138998e9a73296dfb5876556daa8827ff7f4f8a41c4",
+    "build/bootloader/CMakeFiles/3.30.2/CMakeDetermineCompilerABI_C.bin": "280424467fff87b40add1d4e48f3df66bdbfa05b3a55e7505e0f8bd3c4889b8a",
+    "build/xiaozhi.elf": "54d5784df6833b91e0e1e2c68168fd88377222dce51cf789ac39018b6c778569"
+  },
+  "idf_exit_code": 0,
+  "hook_symbol_check": {
+    "passed": true,
+    "symbols": [
+      "4218abf8 W siot_voice_on_pcm",
+      "4218ac00 W siot_voice_on_playback_write",
+      "4218abf0 W siot_voice_on_state"
+    ],
+    "expected": "three weak no-op hooks"
+  },
+  "wrapper_exit_code": 0,
+  "binary_size_bytes": 2597232,
+  "reviewed_utc": "2026-12-07T03:29:49.604938+00:00"
+}

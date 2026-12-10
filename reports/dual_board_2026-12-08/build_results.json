@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "toolchain": "ESP-IDF v5.5 / GNU Xtensa 14.2.0",
+  "results": [
+    {
+      "board": "voice",
+      "profile": "outputs_disabled",
+      "target_build": "passed",
+      "configuration_mismatches": [],
+      "binary_bytes": 2599904,
+      "artifacts": {
+        "/Users/summer/.cache/siot-builds/dual-20261208/voice/sdkconfig": "1123583f90e7957c21fca565717e007c7c6eb2162475d56ba3c49cf084fb4832",
+        "/Users/summer/.cache/siot-builds/dual-20261208/voice/build/xiaozhi.elf": "47c3ec0a4c2b2709ee68614a179964f15b78e31aa4e476cd2742ece51ddf2624",
+        "/Users/summer/.cache/siot-builds/dual-20261208/voice/build/xiaozhi.bin": "f963804b19a65aee0c6c2fabcea7a392b8f74b23a62b68839bcb9c224e1fd52d"
+      },
+      "flashed": false,
+      "hardware_tested": false
+    },
+    {
+      "board": "voice",
+      "profile": "compile_only_DO_NOT_FLASH",
+      "target_build": "passed",
+      "configuration_mismatches": [],
+      "binary_bytes": 2640752,
+      "artifacts": {
+        "/Users/summer/.cache/siot-builds/dual-20261208/voice/sdkconfig.DO_NOT_FLASH": "9b63acf0faad4ccafb3f70b2481f594447c2f3cb4a1f870300e96d11a214aa50",
+        "/Users/summer/.cache/siot-builds/dual-20261208/voice/build-DO_NOT_FLASH/xiaozhi.elf": "956b8a520be35d19dbe49fb17181d9d89c8c31229a2959b4c55f7526c1f38a67",
+        "/Users/summer/.cache/siot-builds/dual-20261208/voice/build-DO_NOT_FLASH/xiaozhi.bin": "404eb022c1166c98b2c1f95eba4ff032403c1bf9f3772abc7ac4b2e170f03146"
+      },
+      "flashed": false,
+      "hardware_tested": false
+    },
+    {
+      "board": "robot",
+      "profile": "outputs_disabled",
+      "target_build": "passed",
+      "configuration_mismatches": [],
+      "binary_bytes": 235536,
+      "artifacts": {
+        "/Users/summer/.cache/siot-builds/dual-20261208/robot/sdkconfig": "924874b2bd13bd108c2f42ed971442878e1735996f17c6afcba2873bda4ac273",
+        "/Users/summer/.cache/siot-builds/dual-20261208/robot/build/siot_robot.elf": "7abe53b19fa93ace125351e3cb6210e06a70cb978929f0f88618033d6fc79d42",
+        "/Users/summer/.cache/siot-builds/dual-20261208/robot/build/siot_robot.bin": "e487a98e4a1dae962fd3513aecc5c0b86ebd9534bc7a3d2fd5eeb2a3255683a8"
+      },
+      "flashed": false,
+      "hardware_tested": false
+    },
+    {
+      "board": "robot",
+      "profile": "compile_only_DO_NOT_FLASH",
+      "target_build": "passed",
+      "configuration_mismatches": [],
+      "binary_bytes": 339760,
+      "artifacts": {
+        "/Users/summer/.cache/siot-builds/dual-20261208/robot/sdkconfig.DO_NOT_FLASH": "61a9b02263c6721a6c12edf87d5f789129a8ab16a941ef6cf5ed877c9fbd57d1",
+        "/Users/summer/.cache/siot-builds/dual-20261208/robot/build-DO_NOT_FLASH/siot_robot.elf": "0d0d4027d72cef036017985936659eb72cbde35e7c223b4cf1f5d70092a674bf",
+        "/Users/summer/.cache/siot-builds/dual-20261208/robot/build-DO_NOT_FLASH/siot_robot.bin": "55fdd46972d0e95b2ff8ad78f82196f9dfeee2383848969bbe8a41efbb2cd1b3"
+      },
+      "flashed": false,
+      "hardware_tested": false
+    }
+  ],
+  "source_matches_delivered": true,
+  "note": "These are candidate software builds, not SIOT Device seller firmware. GPIOs in enabled profiles are compile-test placeholders. No flash or hardware test.",
+  "reproduction_tools_sha256": {
+    "tools/prepare_dual_build.py": "bffac3a8836e581526ca20402074fd70afd8f0ca4e4ceccc7d108e350dc318f5",
+    "tools/verify_dual_build.py": "81ad5e88ad68d3bddf9278b4829a215157b1878d58a1e9d1462b82786ce2f70c",
+    "tools/prepare_voice_build.py": "d5b9a6367fd977a51f2d43043722863237061f4289d5a121d99438c485bf2ae2"
+  }
+}

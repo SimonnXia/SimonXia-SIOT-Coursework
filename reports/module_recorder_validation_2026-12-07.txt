@@ -1,0 +1,49 @@
+External microphone module correction, 7 December 2026
+
+Computer audio capture and DSP removed. Module serial receiver implemented with W1 SOUND and W1 LUX / standalone BH1750 support. Shared/separate serial ports; CRC and monotonic ordering; changed session stops capture. New data/module.sqlite3 isolates earlier live.sqlite3. CSV retains microphone session, sequence and uptime. Tests use temporary DB or mocked serial input and do not establish physical acquisition. Module model, wiring, signal configuration and producer firmware remain unverified. No firmware was flashed.
+
+test_1_empty (__main__.Audit.test_1_empty) ... ok
+test_2_write_export (__main__.Audit.test_2_write_export) ... ok
+test_3_rejection (__main__.Audit.test_3_rejection) ... ok
+test_4_rule (__main__.Audit.test_4_rule) ... ok
+test_5_labels (__main__.Audit.test_5_labels) ... ok
+test_6_grid (__main__.Audit.test_6_grid) ... ok
+test_7_channel_reset (__main__.Audit.test_7_channel_reset) ... ok
+test_8_metadata_export (__main__.Audit.test_8_metadata_export) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.586s
+
+OK
+
+PASS CRC matches standard check vector
+PASS module feature and invalid marker
+PASS corrupt, extra-field and overflow frames rejected
+PASS fragmented lines and oversized recovery
+PASS duplicate, stale and changed boot session
+PASS both light formats supported
+PASS no computer audio capture APIs in production
+7 serial/source checks passed; synthetic frames only.
+
+PASS shared port, provenance, duplicate rejection and restart stop
+PASS separate ports, paired row and cleanup
+PASS missing/invalid module input produces no fabricated sound
+3 mocked capture flows passed; no hardware or browser permissions tested.
+
+Source SHA256:
+b8f478c234280ee0dfaa42c75836f2f4eb26b2f9bfde37881e140b0ec0435e29  BH1750_Only/BH1750_Only.ino
+c42f7b2ce610864302ce1a7e7614ce83bc716b4fa8eb615d7a11e15e460db438  CAPTURE.md
+7c9172a0e423d63f9dd7d95b3dc7c5b176c005c6c96c599098c412c89e3a004b  README.md
+a59e067a3b51df2862d1fd69a8afaff36b8014be59ee685d0e50ef85ae69f196  Start.command
+d2675ad51c6b0ae7f76be3b296a29f20410811824586fbc2003d86abb9192d85  metrics.py
+a333f30f222afd13c960e2ba647192e79acb3fcb3b9b37064e7e125a8387f695  server.py
+27c8090a78d7b9e6a795fc114edefcbe34907bf4ef01c666f26314bbe9e0b654  tests/test_backend.py
+3c3416670756bb3cc7022f7025514b9d40b39bd8ebbdb273a2dd847a2a212b90  tests/test_capture.js
+f6856194c2b8ecb2c648ed32195e66ef71ccb058add2d570bce79ad677e5595d  tests/test_serial.js
+1d9720e65b03bcff0f808d2d7e348521c862ca6ef8ec19f57fe3a3653d63ea4b  web/app.js
+553351a10e8bcd40edf901a67cd7daa187b5dfea4f9b1827e349dc8d9543b68a  web/capture.js
+b2d080780e7a2314be3e417e0e9cce4b1f96143eaab4caa815a481fa8710cd1e  web/index.html
+50826da7976d27d6663cd7f815cf32af392323bc97e2c5c2253289c6ed7f7dfa  web/serial_protocol.js
+d05d8ff0b999811f44b1dc17dc545168faf6accf8fce485fb27948123f3e292d  web/style.css
+
+Report PDF: 8 pages, cover + 6 body + references. Minimum native text 10 pt; page bounds and all rendered pages checked.

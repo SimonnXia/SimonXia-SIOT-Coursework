@@ -1,0 +1,3 @@
+4218abf8 W siot_voice_on_pcm
+4218ac00 W siot_voice_on_playback_write
+4218abf0 W siot_voice_on_state

@@ -1,0 +1,26 @@
+Changes on9December2026
+
+Architecture
+- Replaced the prior two-ESP32 design with the actual single-ESP32-S3 wiring.
+- Removed BH1750 and the light/sound reminder experiment from active firmware, recorder and report.
+- Added SH1106 OLED9/10, touch11, IR12/13, yaw38 and pitch39 mapping; preserved I2S microphone4/5/6 and amplifier7/15/16.
+
+Firmware
+- Added the three tutorial MCP interfaces and bounded two-axis motion/emotion sequences.
+- Added explicit new touch and IR policies, documented separately from manufacturer behaviour.
+- Added module PCM features, ambient-validity gates, event chronology and WL1 telemetry.
+- Kept cloud dialogue; disabled wake-word upload/debug audio/acoustic provisioning and automatic firmware replacement.
+- Built separate PWM-disabled and limited-motion images; no device was flashed.
+
+Recorder
+- Replaced browser/dual-port assumptions with a single read-only Python serial gateway.
+- Introduced a separate SQLite schema for captures, validated frames, independent contexts and manual response checks.
+- Added daily/weekly sample coverage, sequence gaps, actual processed audio duration, labelled noise reference, scenario trigger fractions and local command queue latency.
+- Exported flat samples/events, raw frames, observations, manual checks and a self-contained HTML view.
+- No synthetic records or copied legacy database shipped.
+
+Report
+- Rewrote the title, research question, system diagram, sensing/DSP, actuation, recording, validation, limitations and contributions for the actual current robot.
+- Kept six main-text pages, at least10pt, cover and references.
+- Disclosed substantive AI assistance, the user's reported assembly, target-build evidence and the lack of new firmware hardware tests/real longitudinal data.
+- Code/data/video publication URLs remain to be supplied.

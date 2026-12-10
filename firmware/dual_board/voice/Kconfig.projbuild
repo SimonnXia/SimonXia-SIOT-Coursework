@@ -1,0 +1,13 @@
+menu "SIOT dual-board bridge"
+config SIOT_DUAL_WIRING_VERIFIED
+    bool "Enable UART only after physical wiring review"
+    default n
+config SIOT_DUAL_TX
+    int "Dedicated UART1 TX GPIO (-1 = unset)"
+    range -1 48
+    default -1
+config SIOT_DUAL_RX
+    int "Dedicated UART1 RX GPIO (-1 = unset)"
+    range -1 48
+    default -1
+endmenu

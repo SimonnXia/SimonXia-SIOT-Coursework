@@ -1,0 +1,48 @@
+SIOT Device AI 单板整合包 — 从这里开始
+
+这个包是根据你给出的接线图、飞书教程和小智2.1.0源码重新实现的单板版本；不是从ESP32读回的源代码，也不是原厂固件逐字恢复。
+你目前已组装好的机器人保留不动。本轮没有烧录、擦除或修改它。
+
+一、看懂整机
+先读 PROJECT_AUDIT.zh-CN.txt、PINOUT.csv 和 BEHAVIOUR_AND_ACCEPTANCE.txt。
+一块ESP32-S3负责音频、屏幕、触摸、两个红外、两个舵机。
+没有BH1750、没有双板串口。GPIO12/13的左右标签在教程和图中冲突，数据保持按引脚命名。
+扬声器接MAX98357A输出端；不要把它接ESP GPIO。INMP441是数据来源，电脑麦克风不会被打开。
+
+二、程序在什么位置
+firmware_project/ 是已经整合好的ESP-IDF工程；main/boards/device-ai 是板级接线，main/device 是动作/传感/记录。
+main/siot 和音频/应用中的hook是本项目加入的观测接口；其它小智部分保留原作者许可证。
+firmware_project/dependencies.lock 锁定本次依赖。无需Arduino IDE，它不是Arduino sketch。
+原始小智源码和桌面原文件没有被覆盖。旧记录器与报告备份在SIOT工作区 backups/pre_single_board_20261209。
+
+三、电脑软件测试（不会连机器人）
+在SIOT DeviceRecorder中创建Python虚拟环境并安装requirements.txt，然后运行：
+.venv/bin/python -B -m unittest discover -s tests
+Unix/macOS的串口测试使用虚拟PTY，并不访问ESP32；所有生成数据只在临时目录。
+C++核心测试：c++ -std=c++17 tests/test_device_core.cpp -o /tmp/test_device_core && /tmp/test_device_core
+测试不能证明实物屏幕、麦克风、舵机已经工作。
+
+四、实际目标编译
+安装并激活ESP-IDF v5.5；工程应放在不含空格的绝对路径，例如 ~/device-ai/firmware_project。
+在firmware_project中运行：
+idf.py -DIDF_TARGET=esp32s3 '-DSDKCONFIG_DEFAULTS=sdkconfig.defaults;siot.defaults' -DBOARD_TYPE=device-ai -DBOARD_NAME=device-ai build
+此命令只编译，不烧录。
+menuconfig -> SIOT Device single-board reconstruction 可设方向、输入有效电平、行程。默认不启用PWM；启用前核对机械中心、供电和线束。
+源码内部借用compact-wifi Kconfig选项以沿用小智字体和屏幕配置，但实际编译目录与BOARD_NAME是device-ai。
+两个已编译配置位于 binaries/：bench_pwm_disabled 和 motion_enabled_limits_60_120。后者不是已完成机械校准的成品固件。
+不要仅烧录xiaozhi.bin到地址0；完整固件还包含bootloader、分区表、ota初始数据和assets，flash_args列出了实际地址。
+当前没有可用的原板完整备份，首次替换应先确认教程提供的原厂恢复渠道确实可用，或用备用N16R8开发板验证。此包不自动烧录。
+
+五、启动记录器
+已有本机项目：双击SIOT DeviceRecorder/Start.command，或在其目录运行 .venv/bin/python -B server.py。
+新解压环境：python3 -m venv .venv；.venv/bin/python -m pip install -r requirements.txt；.venv/bin/python -B server.py。
+打开 http://127.0.0.1:8767 ，选机器人的COM/USB转串口端口，点击Record。关闭Arduino串口监视器，避免占用。
+记录器默认115200，DTR/RTS不主动复位，不发送控制指令。厂家原固件如果没有WL1输出，就不会有数据；要等重建固件完成上机验收后才能直接采它的数据。
+Record仅开始接收真实串口帧，不会模拟传感器。收不到帧时保持“waiting”，不能把零行当成功采集。
+新数据库：data/device_interactions.sqlite3，旧光照数据库不自动导入。
+数据需要电脑、服务器和串口连接持续工作；本版没有板载离线缓存，电脑休眠期间属于缺口。
+
+六、最短实体验收顺序
+先核对模块供电与GPIO；再无舵机负载验证屏幕/麦克风/语音；逐个遮挡红外并记录12/13；测试短触摸/长按说话；最后单轴中心、方向、限位和双轴动作。
+实物成功、失败和未测都写进人工观察，不用程序“completed”代替目测成功。
+开始实际七天窗口，记录各场景实际时长与缺口。若达不到课程约一周，向导师确认缩短采样安排；不要用合成数据补齐。

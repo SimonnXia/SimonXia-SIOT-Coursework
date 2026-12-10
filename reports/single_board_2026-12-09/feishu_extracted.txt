@@ -1,0 +1,8 @@
+page: 设备机器人复刻笔记（3D打印版）
+heading1: 一、项目说明
+text: 有问题可以抖音搜“哩小伍的手搓之路”博主，加群交流。视频演示：https://v.douyin.com/04Cu9LrVf9w/
+text: 按照下面的流程组装，小白也能轻松制作属于自己的设备机器人。有问题详见 四、问题答疑
+IMAGE K4u1dmQj0ovuhNxwDn0crCQrnie {'type': 'image', 'parent_id': 'D490dcxXMoOJyyxukpZccdcSnBb', 'locked': False, 'hidden': False, 'align': 'center', 'image': {'token': 'Kb6RbWZADoOq04xelr3c8KM6nce', 'mimeType': 'image/png', 'size': 217444, 'scale': 0.3384615384615385, 'width': 520, 'height': 648, 'name': '69624f65-2e83-4b67-aa34-bf031661f65a.png', 'crop': [0, 0, 0, 0], 'rotation': 0, 'caption': {'text': {'apool': {'nextNum': 0, 'numToAttrib': None}, 'initialAttributedTexts': {'attribs': None, 'text': None}}}}, 'area_comments': {}}
+text: 不想一个个买材料？那就找小匠！
+heading2: 1、DIY成果（展示抖音部分成品）
+heading2: 2、材料与工具清单（仅供参考）

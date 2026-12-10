@@ -1,0 +1,4 @@
+Refine the existing recorder, not its visual identity. Keep paper #F6F8FC, ink #18334B, blue #284C97, orange #C14B19, teal #176B60, grey #8193AB; Avenir Next for UI, 10 pt minimum figure text in the report.
+Problem review: idle overwhelms voice bars; IR traces overlap; motion summaries obscure brief moves; axes contain excessive empty range and weekly ticks can be ambiguous.
+Design: direct-labelled separate IR/touch tracks, voice non-idle bars with idle share stated separately and explicit denominator, a full-day/one-hour selector for commanded-pose ranges, and data-dependent sound limits. Preserve gaps and never imply the chart measures physical position. Show coverage as counts with separators. Keep a visible synthetic label.
+Report: conversational academic English, specific design reasons, fewer repeated status disclaimers, no fabricated personal experiences. Retain attribution and measured/synthetic distinction. Keep 6 main pages.

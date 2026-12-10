@@ -1,0 +1,8 @@
+{
+  "target_build": true,
+  "motion_enabled": true,
+  "hardware_tested": false,
+  "flashed": false,
+  "app_bytes": 2612448,
+  "sha256": "ff8a68f1d551c26e5aa63f478763065f27930ef36fc79dd31ed95b6282327251"
+}

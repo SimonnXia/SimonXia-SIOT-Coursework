@@ -1,0 +1,335 @@
+page: 设备机器人复刻笔记（3D打印版）
+SYNCED_REFERENCE YlppdA5wyoNUO1xILm4c5dt1njc {"type": "synced_reference", "hidden": false, "src_page_id": "EmmpddU5Rop4V5xrGfMcP8Hvngh", "src_block_id": "RgRqdP1K7sYk6RbffZ8c5bSanmd", "parent_id": "OpqodJBo4oROIfxO8tUcxvzvn5f", "locked": false}
+heading1: 一、项目说明
+text: 有问题可以抖音搜“哩小伍的手搓之路”博主，加群交流。视频演示：https://v.douyin.com/04Cu9LrVf9w/
+text: 按照下面的流程组装，小白也能轻松制作属于自己的设备机器人。有问题详见 四、问题答疑
+IMAGE K4u1dmQj0ovuhNxwDn0crCQrnie {"type": "image", "locked": false, "align": "center", "parent_id": "D490dcxXMoOJyyxukpZccdcSnBb", "hidden": false, "image": {"height": 648, "mimeType": "image/png", "scale": 0.3384615384615385, "width": 520, "name": "69624f65-2e83-4b67-aa34-bf031661f65a.png", "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "Kb6RbWZADoOq04xelr3c8KM6nce", "size": 217444}, "area_comments": {}}
+text: 不想一个个买材料？那就找小匠！
+text: 材料包、3D打印、定制咨询可找小匠
+IMAGE B1DAdI4OMo1v70x9DCbcnrfNnbd {"locked": false, "hidden": false, "image": {"mimeType": "image/jpeg", "scale": 0.16725559481743227, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"text": {"0": "QQ：1006636621\n"}, "attribs": {"0": "|1+e"}}}}, "token": "BvD9bZtjZo8hJnxjZatc5XWindb", "size": 308350, "width": 849, "height": 864, "name": "cc7f02dfb5614a442ffbed4653223a29.jpg", "crop": [0, 0, 0, 0]}, "area_comments": {}, "type": "image", "parent_id": "YV1BdaMfpoZ4FMxAaN3cwrjQn7b", "align": "center"}
+heading2: 1、DIY成果（展示抖音部分成品）
+IMAGE C5ghdw9aPoT6XwxUzzYc5FlFnF5 {"type": "image", "align": "center", "image": {"rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+8"}, "text": {"0": "@每天都有惊喜\n"}}}}, "token": "HQCVbwSs3oqA8dxArmrcRoaJnVc", "scale": 1, "width": 479, "height": 528, "name": "image.png", "mimeType": "image/png", "size": 274509, "crop": [0, 0, 0, 0]}, "parent_id": "TMo1duEIgo3kSnxcQACcccy7nve", "locked": false, "hidden": false, "area_comments": {}}
+IMAGE TszzdK3P0oBrlixD9r3cFz6cnQE {"type": "image", "parent_id": "I3YbdS0EzojTDCxzDLKc88SDnwh", "locked": false, "hidden": false, "align": "center", "image": {"mimeType": "image/png", "size": 740341, "width": 811, "height": 888, "token": "TevpbXsJ7of3OYx8utGcVo75nTd", "name": "image.png", "crop": [0.0772, 0, 1, 1], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+7"}, "text": {"0": "@我不是杨柳\n"}}}}, "scale": 0.3114620062138658}, "area_comments": {}}
+IMAGE FoqidUduBoUU0qx6p5DcnZmnnuh {"locked": false, "area_comments": {}, "hidden": false, "align": "center", "image": {"crop": [0, 0, 0, 0], "rotation": 0, "token": "EC3qboB0LopTzvxQ7YZcti6wnCd", "size": 512700, "name": "image.png", "height": 830, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+6"}, "text": {"0": "@CC果冻\n"}}}}, "mimeType": "image/png", "scale": 0.33234859675036926, "width": 677}, "type": "image", "parent_id": "Nmf0d75kyo7mz1xvV08cPHuPnFb"}
+IMAGE PaZEd0vaIo95z6xinoDcQUDwnwM {"locked": false, "image": {"token": "UHRgbZi2RozlmFx6znBcZjgOnoh", "mimeType": "image/png", "scale": 1, "width": 485, "name": "image.png", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+6"}, "text": {"0": "@平安是福\n"}}}}, "size": 311437, "height": 714, "crop": [0, 0, 0, 0], "rotation": 0}, "area_comments": {}, "type": "image", "parent_id": "WYJidDbynoc5YaxY99Dc2KmCnbe", "hidden": false, "align": "center"}
+IMAGE JJS7dErNvoy5Zvx3MjWcExuln6g {"type": "image", "parent_id": "K45ddzZr3oLtHxxAlzVc6jXZnOh", "locked": false, "hidden": false, "align": "center", "image": {"name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+4"}, "text": {"0": "@月亮\n"}}}}, "mimeType": "image/png", "size": 470348, "scale": 1, "height": 803, "token": "RaDnbna4Loo7SCx9IZhch6qsn1f", "width": 535}, "area_comments": {}}
+IMAGE UPRFd5TLFo0VZrxH64gcAmpPnxh {"image": {"crop": [0, 0, 0, 0], "rotation": 0, "token": "IPDcbzI2pohVy6xPvO2cOB1Mn0e", "size": 356553, "width": 567, "height": 856, "name": "image.png", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+7"}, "text": {"0": "@月华唯照君\n"}}}}, "mimeType": "image/png", "scale": 0.42857142857142855}, "type": "image", "locked": false, "hidden": false, "align": "center", "area_comments": {}, "parent_id": "KV7fdpEysoJokoxh6oJc5sU8nUh"}
+IMAGE LMB9dEKOjo3FsExAwZYcM9WYnQg {"align": "center", "image": {"token": "L7GwbcIJ2oRPhdx5nXGchq2fnvc", "mimeType": "image/png", "width": 250, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+5"}, "text": {"0": "@布拿拿\n"}}}}, "size": 76849, "scale": 1, "height": 280, "crop": [0, 0, 0, 0]}, "parent_id": "X8J5dQX8FoZArzxLZUjc2Bw7nCb", "hidden": false, "locked": false, "area_comments": {}, "type": "image"}
+IMAGE Ln3ids857ox2HAxOoURcEGoAnoW {"locked": false, "hidden": false, "align": "center", "area_comments": {}, "parent_id": "RJ7Gdq7kYoDgdRxwhzJcHRZrnGT", "image": {"token": "Iaapb27pzoqAkxxLN8BcSWuBnyf", "mimeType": "image/png", "size": 298057, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"text": {"0": "@YOLO\n"}, "attribs": {"0": "|1+6"}}}}, "scale": 0.3968253968253968, "width": 504, "height": 779, "name": "image.png", "crop": [0, 0.0136, 1, 0.9319]}, "type": "image"}
+IMAGE TObRdFlwJoRaZRxBy3OcrDIsnTS {"align": "center", "image": {"size": 438726, "scale": 0.40350877192982454, "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+l"}, "text": {"0": "@𝓒𝓬𝒊𝓴𝓼𝓼𝓼î𝓮𝓻\n"}}}}, "name": "image.png", "rotation": 0, "token": "LgV7bClcpox85Wx4I4Ics0O8nid", "mimeType": "image/png", "width": 513, "height": 706}, "type": "image", "parent_id": "YUgCdTZQnoJlXuxPHgYcaF9knIc", "area_comments": {}, "locked": false, "hidden": false}
+heading2: 2、材料与工具清单（仅供参考）
+text: 配件
+text: 规格
+text: 数量
+text: 图片
+text: 双击下面图片放大，打开手机淘宝扫码查看
+text: 备注
+text: 基础版本材料
+text: ESP32 S3 开发板 N16R8
+text: 已焊接引脚
+text: 1
+IMAGE HvhndcmFjopJ3dxyN3bcjdJ6nhh {"locked": false, "align": "center", "image": {"token": "Xk6yb59PoouwdAxUQ4BcAKVpnno", "scale": 0.141804788213628, "height": 442, "name": "image.png", "mimeType": "image/png", "size": 200537, "width": 543, "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "parent_id": "PaHAdxxuSo8cwpx9Ge2cfp1kn6b", "hidden": false, "area_comments": {}, "type": "image"}
+IMAGE Whvsdqfaco4pPRxclM2cnkd0nad {"type": "image", "parent_id": "BeredzFHzoMDslxqnmScFl2DnEc", "hidden": false, "align": "", "image": {"token": "R2jPbJzsFoOfA0xfRKpcfXiln9e", "scale": 0.24, "mimeType": "image/jpeg", "size": 35122, "width": 300, "height": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "locked": false, "area_comments": {}}
+text: 1.3 寸OLED液晶屏幕
+text:  GND开头四针版、1.3寸SH1106驱动、已焊排针 、定位孔为圆孔
+text: 1
+IMAGE GiCCd1q3UosHs5xDldvc3CElnwb {"locked": false, "image": {"size": 580226, "scale": 0.08718487394957983, "name": "image.png", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}, "token": "FUsGbRiUgo4AmrxEVh3cyOMtnJh", "mimeType": "image/png", "width": 952, "height": 870, "rotation": 0}, "area_comments": {}, "type": "image", "parent_id": "ZiVYdIkNUo9blkxqxBlc2Ok4nWb", "hidden": false, "align": "center"}
+IMAGE PvI6dHmXZoqbHExNzD7cfPREnEb {"locked": false, "hidden": false, "align": "", "image": {"rotation": 0, "caption": {"text": {"apool": {"numToAttrib": null, "nextNum": 0}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "W7ombQx27oLm6kxUB76cUVijnyd", "mimeType": "image/jpeg", "width": 300, "height": 300, "size": 33894, "scale": 0.24666666666666667, "name": "filename.jpeg", "crop": [0, 0, 0, 0]}, "type": "image", "parent_id": "VGAddG9DcoNpnox9dYMcRyBWnEg", "area_comments": {}}
+text: 蓝色，白色都可以，自己喜欢就行
+text: MG90S金属齿舵机 
+text: 0-180度 金属齿
+text: 2
+IMAGE UFyXdlqZ2otfoyx58BFcTJ2XnhS {"type": "image", "parent_id": "UK2RdhhmzoVZBzx17qFcMMennMc", "align": "center", "image": {"token": "UuNzbZGYhoZzb0xLp9tcS7VpnKc", "size": 458380, "name": "image.png", "crop": [0, 0, 0, 0], "mimeType": "image/png", "scale": 0.09800664451827243, "width": 602, "height": 597, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}}, "locked": false, "hidden": false, "area_comments": {}}
+IMAGE XF6jdk9pio9DAfxoxwZckrdinue {"locked": false, "image": {"size": 10774, "width": 146, "height": 149, "rotation": 0, "token": "Jqmlbt8moozuuCxL00OcPHG9nve", "scale": 0.4520547945205479, "name": "image.png", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/png"}, "area_comments": {}, "type": "image", "parent_id": "KxUcdijPdoWR36xaKPIcQEI9nGe", "align": "center", "hidden": false}
+text: TTP223电容触摸模块
+text: 3Pin、已焊排针版
+text: 1
+IMAGE Cvp2dcHJ8okViYx9KGBcmgMJnlb {"locked": false, "hidden": false, "image": {"mimeType": "image/png", "size": 412046, "scale": 0.09501557632398754, "height": 629, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}, "token": "S3s2bFlM9oe3aYxCI2uclx21ngg", "width": 642, "name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0}, "type": "image", "align": "center", "area_comments": {}, "parent_id": "EVDwdZzDaoU6OUxZGW0chwjJnCe"}
+IMAGE IhltdbtNXoquxVxSKL9ctyiqn2f {"align": "", "image": {"size": 34321, "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "UqeNbK6NqoAyLgxYrsHcZTNonHf", "mimeType": "image/jpeg", "scale": 0.19, "width": 300, "height": 300, "name": "filename.jpeg"}, "area_comments": {}, "type": "image", "parent_id": "PAACdpmjGoIXXYxbjOIc5UpbnTh", "locked": false, "hidden": false}
+text: 红外循迹/避障模块 
+text: 3.3-5V、2-30cm检测距离可调
+text: 2
+IMAGE WuWFdlRRKoYP05xiJ9Cc8pjPnOe {"image": {"crop": [0, 0, 0, 0], "rotation": 0, "token": "NOUubUjaDoc1jNxO8H5cdUU8nhb", "size": 325963, "scale": 0.08589951377633712, "height": 554, "name": "image.png", "mimeType": "image/png", "width": 617, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "area_comments": {}, "type": "image", "hidden": false, "align": "center", "parent_id": "NRV4dgPVKoUHZdxUgKPceHl9nyb", "locked": false}
+IMAGE QSCndkCKbout4RxnSBocWJLinlf {"locked": false, "type": "image", "parent_id": "VvuId3461oMzlOxzIVLcAV18neg", "hidden": false, "align": "", "image": {"token": "E6UMbVlp2odSG1xUKkRcYnR9nNb", "mimeType": "image/jpeg", "scale": 0.17666666666666667, "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "size": 34375, "width": 300, "height": 300, "name": "filename.jpeg"}, "area_comments": {}}
+text: 多路DC电源模块+电源适配器
+text: 3.3v/5v输出，最大3A电流负载
+text: 1
+IMAGE RftKdGsSGo0Mcnx2u9jcOoDznGC {"image": {"token": "D1gEblvhFoe0C0xF0HTcyvEEnwh", "size": 431826, "height": 566, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/png", "scale": 0.08972267536704731, "width": 613, "crop": [0, 0, 0, 0]}, "type": "image", "parent_id": "T9K9dXkKEobXEixXZERcAw1En9c", "align": "center", "area_comments": {}, "locked": false, "hidden": false}
+IMAGE YtqPdTvaooHucaxRmhscjFB0njd {"align": "", "locked": false, "hidden": false, "image": {"rotation": 0, "caption": {"text": {"initialAttributedTexts": {"attribs": null, "text": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}, "mimeType": "image/jpeg", "scale": 0.17666666666666667, "width": 300, "height": 300, "name": "filename.jpeg", "token": "JyC7bgIa4oS993xpAa2cSuoLnIc", "size": 34853, "crop": [0, 0, 0, 0]}, "area_comments": {}, "type": "image", "parent_id": "C7dYdjVY4oA221xcFefccK9rndh"}
+text: 3D打印外壳
+text: MW基础版地址
+LINK ['link', 'https://makerworld.com.cn/zh/models/3099857-zhuo-mian-meng-wu-wa-leng-esp32biao-qing-ji-qi-ren#profileId-3650017']
+text: 外壳打印1套
+text: 1
+IMAGE WFREdbx40oKBwgxH6l5cwxhPnme {"align": "center", "area_comments": {}, "type": "image", "parent_id": "DMuWddIs1omPirxn085cnqtLnTe", "hidden": false, "image": {"token": "MMelbE9D7o0kgRx3IVoc28BMnpg", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+a"}, "text": {"0": "小安AI语音优化款\n"}}}}, "scale": 1, "width": 779, "height": 661, "name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0, "mimeType": "image/png", "size": 877950}, "locked": false}
+IMAGE EaBfdSe0IoUv5mx2uFkclQu8nte {"type": "image", "locked": false, "hidden": false, "area_comments": {}, "parent_id": "J3jxdus1XoXVXJx0hidc4moDnMe", "align": "center", "image": {"mimeType": "image/png", "size": 12257, "scale": 0.7745676056338029, "width": 142, "height": 177, "crop": [0, 0, 1, 0.8474], "token": "UhKrbYnQtouwpXx1wRcc9rUlndd", "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"text": {"0": "蜡BIM小匠\n"}, "attribs": {"0": "|1+7"}}}}}}
+text: 或闲鱼：小安三维
+text: https://m.tb.cn/h.jPBOOAh?tk=zk6j6Ucj90e
+text: 平头螺丝
+text: （注意要平头螺丝的）
+text: M2*4数量10-底座和戳摸位置
+text: M2*6数量4-身体位置
+text: M2*8数量1-舵机支架位置
+text: M2.5*8数量1-舵机连接
+text: M3*4数量4-电源位置
+text: M3*6数量4-显示器位置
+text: 套
+IMAGE IiVedaylKo8BdzxPq18c46lSnrh {"image": {"token": "Iag8bYelCoidYHxzwZncV2Ulnyh", "scale": 1, "height": 581, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/png", "size": 718721, "width": 1108, "name": "image.png", "crop": [0, 0, 0, 0]}, "area_comments": {}, "align": "center", "locked": false, "hidden": false, "type": "image", "parent_id": "SgGVdVGJyo3cBqxkoDjcqV09nch"}
+text: 可以购买M2M2.5M3套装
+IMAGE HZP0d5BB7oQssmxay5tcfXJ9n0e {"area_comments": {}, "type": "image", "locked": false, "image": {"scale": 0.6164383561643838, "width": 146, "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "OSARbz2L4o2gEfxk6xmc9FSInsb", "mimeType": "image/png", "name": "image.png", "rotation": 0, "size": 10627, "height": 150}, "parent_id": "UpIMdNQ9OorULVxR192cAycgnBf", "hidden": false, "align": "center"}
+text: 螺丝孔有误差，可以稍微用螺丝刀扩下孔
+text: 或者购买自攻螺丝
+text: 金手指高温胶带
+text: 5-12mm宽
+text: 1
+IMAGE BL6rdz240otdVZxSBPZcm2KUnWd {"area_comments": {}, "type": "image", "parent_id": "NrFtd66BTo5Hb8xhlRnct273nhh", "hidden": false, "align": "center", "image": {"scale": 0.09768211920529801, "height": 593, "name": "image.png", "rotation": 0, "token": "T1tmbCMk0oV284xVfVvccHFnnTm", "mimeType": "image/png", "size": 228322, "width": 604, "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "locked": false}
+IMAGE EQrJdoOyqoxESnxsStMc02YEn6b {"type": "image", "align": "center", "image": {"rotation": 0, "token": "DVsJbfFwgoGoK2xsmrichoOKnIh", "scale": 0.19666666666666666, "width": 300, "height": 300, "name": "image.png", "mimeType": "image/png", "size": 6679, "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}}, "area_comments": {}, "parent_id": "FmqSd3s76o6qrFxq3z4ctNI1n7e", "locked": false, "hidden": false}
+text: 硅胶杜邦线
+text: 母对母20cm：接模块
+text: 红4黑4白1蓝1绿2黄1
+text: 公对母10cm ：接舵机
+text: 红2黑2黄2
+text: 母对母10cm：接开发板
+text: 红1黑1
+text: 可以多买几条备用
+IMAGE XwuhdDkBUoe2OPxhEfpcsFSFnyc {"align": "center", "area_comments": {}, "hidden": false, "parent_id": "KfI6d1hXPoRwxIx8SA9cvbDKnFf", "locked": false, "image": {"mimeType": "image/png", "size": 162983, "width": 440, "height": 447, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "XmSLbMMjgol3iKxrzjRclLebnwe", "scale": 0.17045454545454544, "name": "image.png", "crop": [0, 0, 0, 0]}, "type": "image"}
+IMAGE C4tydVJzSoL9qnxDXHRcuDHxnfe {"type": "image", "parent_id": "DvrgdgMjaowVnexiZulcYjKxnYf", "area_comments": {}, "locked": false, "hidden": false, "align": "", "image": {"rotation": 0, "size": 34886, "width": 300, "height": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "MVMnb9GRfooKslxZYflctBwknMf", "mimeType": "image/jpeg", "scale": 0.23333333333333334}}
+text: AI语音版本材料（增加）
+text: 杜邦线
+text: 母对母10cm：接模块
+text: 红2黑3白1蓝2绿1黄2
+text: 可以多买几条备用
+IMAGE GKgvdOFGXobS3pxoYIscAX1lnQc {"parent_id": "YByudUZfgoLOLrxNzyKcJE6anud", "align": "center", "image": {"height": 447, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "size": 162983, "scale": 0.17045454545454544, "width": 440, "crop": [0, 0, 0, 0], "token": "LBNNbL7ONortJGxtVY2cdBzNnVc", "mimeType": "image/png", "name": "image.png"}, "area_comments": {}, "type": "image", "locked": false, "hidden": false}
+IMAGE XnXrd0lyAo5rSrxB0BzcFX4En5c {"image": {"size": 38979, "width": 300, "name": "image.png", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "HtAJb2xEXoEF7oxDU61cuZLLnof", "mimeType": "image/png", "scale": 0.23333333333333334, "height": 300, "crop": [0, 0, 0, 0], "rotation": 0}, "area_comments": {}, "parent_id": "QyACd7Savo5KiGxsfMRcNjb5nEb", "locked": false, "hidden": false, "type": "image", "align": "center"}
+text: 语音部分的可用普通杜邦线
+text: 麦克风 INMP441
+text: 已焊接引脚
+text: 1
+IMAGE MsModlJS9oVinAxDS0AcA2HNnsg {"type": "image", "locked": false, "hidden": false, "parent_id": "PIaOddTyMopTnBxGb3XcblU8nfw", "align": "center", "image": {"width": 615, "height": 601, "crop": [0.086, 0.1211, 1, 0.89], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "ShwwbJMU3oXs8ixjDKdcjYc8niM", "mimeType": "image/png", "size": 218294, "scale": 0.13696482894807066, "name": "image.png"}, "area_comments": {}}
+IMAGE GxggdNrBJoOTvuxjzgacPsfwnKe {"area_comments": {}, "parent_id": "A89nda3ccopR5Axj3T5ce5ESnfe", "locked": false, "align": "", "image": {"token": "Q90bb6AiooTZsExu7oycYAQXnmb", "mimeType": "image/jpeg", "size": 34516, "scale": 0.23333333333333334, "width": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "height": 300, "rotation": 0, "caption": {"text": {"apool": {"numToAttrib": null, "nextNum": 0}, "initialAttributedTexts": {"text": null, "attribs": null}}}}, "type": "image", "hidden": false}
+text: 国产芯片就可以
+text: 音频放大器 MAX98357
+text: 已焊接引脚
+text: 1
+IMAGE Wr8RdneHJob97Vx5egjc25ewn2e {"parent_id": "GbiKdBcWLoXyOTxdTbycTNRdnzc", "locked": false, "hidden": false, "image": {"token": "SQnJb1AhooMFm0xGldscG6Dqnew", "crop": [0, 0, 0, 0], "rotation": 0, "mimeType": "image/jpeg", "size": 53181, "scale": 0.0725, "width": 800, "height": 800, "name": "0e46fa7ddb7c6f1b380f0048638db46f.jpg", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "type": "image", "align": "center", "area_comments": {}}
+IMAGE KdZAdzL7HoCLX6xHRiYcAQcansh {"type": "image", "parent_id": "MwFhdvr3AoKAbNxZLM4ccR0on4d", "locked": false, "hidden": false, "align": "", "image": {"token": "K4d9bMoIyoBRJEx6k8QcVyKVntd", "size": 34882, "scale": 0.2, "name": "filename.jpeg", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/jpeg", "width": 300, "height": 300, "crop": [0, 0, 0, 0]}, "area_comments": {}}
+text: 3525腔体喇叭
+text: 4欧3W 
+text: 1
+IMAGE WhBPdSuR5omXbrxcMazcjeyCnIc {"image": {"scale": 0.11895161290322581, "width": 496, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "RB0tb1yKHoYTJoxjcMFc2I0KnV0", "size": 161062, "name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0, "mimeType": "image/png", "height": 425}, "parent_id": "Rfx0dVD2PoWFaqxxm27cqfsSnEh", "locked": false, "hidden": false, "type": "image", "align": "center", "area_comments": {}}
+IMAGE XZKKdGe9Ko1Snbxmgdhcbf3snDc {"parent_id": "BH6OdYN8iojYHuxuaBuclBDWnNb", "hidden": false, "align": "", "image": {"mimeType": "image/jpeg", "size": 34963, "scale": 0.2, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "token": "IAKmbV5FgodzdNx0i66cZSvdnmd", "width": 300, "height": 300, "rotation": 0, "caption": {"text": {"initialAttributedTexts": {"text": null, "attribs": null}, "apool": {"numToAttrib": null, "nextNum": 0}}}}, "type": "image", "locked": false, "area_comments": {}}
+text: 工具
+text: 斜口钳
+text: 5寸6寸都可以，看看那个比较优惠
+text: 1
+IMAGE ItSrdNB6fo0l9gx3GETc0Gm9nsb {"hidden": false, "align": "center", "image": {"scale": 0.1423670668953688, "height": 547, "token": "VJivbJxl8ou0EwxutiocgluNnGc", "mimeType": "image/png", "name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "size": 205539, "width": 583}, "area_comments": {}, "type": "image", "parent_id": "VcQQdYN4Doj3XyxwUVYc8AYInmb", "locked": false}
+IMAGE M0XDd77fKo8FILxbsitcNnU1npf {"locked": false, "hidden": false, "image": {"mimeType": "image/jpeg", "scale": 0.20666666666666667, "width": 300, "height": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "token": "MTJGb1E2zoqrC8xGJCBcDfianUb", "size": 34809, "rotation": 0, "caption": {"text": {"initialAttributedTexts": {"attribs": null, "text": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}}, "area_comments": {}, "type": "image", "parent_id": "R6wmdoWPMoruiVxFiFecGT6MnXb", "align": ""}
+text: USB数据线
+text: Type-c
+text: 1
+IMAGE MwU3d6Pn6oqUY7xibXnc6C8snwc {"area_comments": {}, "image": {"crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"numToAttrib": null, "nextNum": 0}, "initialAttributedTexts": {"text": null, "attribs": null}}}, "mimeType": "image/jpeg", "size": 142917, "scale": 0.07625, "width": 800, "name": "filename.jpeg", "token": "JM6Zb58GkoYNLSx2mEMcQiuMnLb", "height": 800}, "type": "image", "parent_id": "D1Rvdpr7bofsKXxYBxYcPwEmn8f", "locked": false, "hidden": false, "align": ""}
+IMAGE Ep4OdMty9oXyPLxlrQGc8R48nPc {"parent_id": "TKvJdsLD0oaN5yxcNzucP9ILnNf", "locked": false, "image": {"width": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "rotation": 0, "token": "Kvm2bMeY5oO9uLxqinQcwTiknMc", "size": 34312, "scale": 0.20333333333333334, "mimeType": "image/jpeg", "height": 300, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "type": "image", "hidden": false, "align": "", "area_comments": {}}
+text: 一字和十字螺丝刀
+text: 一字：2mm （接喇叭用）
+text: 十字：2mm   （组装用）
+text: 1
+IMAGE SSabdk4iTou681xZv0DcfOVOnrf {"align": "center", "area_comments": {}, "type": "image", "parent_id": "NH2bduiftosxK4xgQ4gcFRxinAf", "locked": false, "hidden": false, "image": {"mimeType": "image/png", "scale": 0.11248073959938366, "width": 649, "height": 593, "crop": [0, 0, 0, 0], "token": "SBSJbtVFeo9RlaxuiXXcr0Y2nvg", "size": 171230, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}}
+IMAGE PENFdEtc6o3CMcxgFT7c6HX3nab {"area_comments": {}, "image": {"token": "DQLZbFl81ofBQix0ZXacOI1knPh", "height": 300, "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/jpeg", "size": 34648, "scale": 0.22, "width": 300, "name": "filename.jpeg"}, "locked": false, "hidden": false, "align": "", "type": "image", "parent_id": "XyqidTl03o9ZDSxR4bacSFEYnhe"}
+text: 选配
+text: DC5521304开关电源线
+text: 公头转母头
+IMAGE IERgdcNXgoHgqaxXM55cf4W5n7g {"locked": false, "align": "center", "image": {"height": 701, "rotation": 0, "token": "IDwCbapWMo9JXbxWU5zcAxzjnAg", "width": 886, "scale": 1, "name": "image.png", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/png", "size": 413887}, "area_comments": {}, "type": "image", "parent_id": "NnBTdQM8UobSxexGAPFcUminnHg", "hidden": false}
+IMAGE DZi1d8oL5oLP7RxKUp5cwOhLnaf {"parent_id": "Jrgtdx7oKoCHQTxxqGic81Ben2b", "locked": false, "align": "", "area_comments": {}, "type": "image", "hidden": false, "image": {"token": "DQ34bwZ5ao0NbJxYSIjcEH3Znc2", "mimeType": "image/jpeg", "size": 35258, "scale": 0.29333333333333333, "height": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "width": 300, "rotation": 0}}
+text: 电源线外接开关
+text: 电动螺丝刀
+text: 套装
+text: 1
+IMAGE H2Codm1O0oKRBcxDoJLcr7Knnre {"parent_id": "MS4TdRNwJoqSUVxBKIbcyV5qn8f", "hidden": false, "locked": false, "align": "center", "image": {"name": "image.png", "rotation": 0, "mimeType": "image/png", "scale": 0.13787638668779714, "width": 631, "height": 599, "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "QFNpbCcNWoCJukxFggUcKNADnNc", "size": 345879}, "area_comments": {}, "type": "image"}
+IMAGE BxqEdIJdZoU2X9xlQJ0c4pnVndc {"locked": false, "type": "image", "parent_id": "Ns13dysnNoCxqkx3eBKchhlJnEc", "hidden": false, "align": "", "image": {"token": "U9T1bcDHOojS9sxRQJ0cQkfenKh", "mimeType": "image/jpeg", "size": 34992, "width": 300, "name": "filename.jpeg", "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"numToAttrib": null, "nextNum": 0}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "scale": 0.26, "height": 300}, "area_comments": {}}
+text: 不想手动拧螺丝可以看这个
+heading1: 二、基础版手搓教程
+heading2: 1、固件烧录
+text: （如果做语音版直接烧录语音版固件，详见语音版升级教程的固件链接）
+text: 步骤 1：连接设备
+text: 用 USB 数据线将设备连接到电脑，确认设备已通电，例如指示灯亮起。
+text: 步骤 2：打开固件羊网站
+text: 在电脑上的 Chrome 或 Edge 浏览器中访问：
+text: https://easyhey.com/share/838634
+text: 请优先使用电脑浏览器，不建议在手机浏览器中进行烧录。
+text: 步骤 3：输入固件码
+text: 在页面中输入的固件码：838634。
+text: 步骤 4：授权 USB 连接
+text: 点击连接或开始烧录后，浏览器会弹出设备选择窗口。请选择正确的设备并确认授权。
+text: （烧录固件如果提示”连接超时“解决方式：换数据线，换电脑USB插入口，按开发板boot键等方式解决。）
+text: 步骤 5：等待烧录完成
+text: 系统会自动完成固件下载、连接检测与烧录流程。烧录期间请不要断开 USB 连接，也不要关闭浏览器页面。
+text: 烧录文字版
+IMAGE ZXTTdym72oJmEjxVr2YcyvROnGB {"type": "image", "locked": false, "parent_id": "K5awdMl0Po4tbhxHfLectLOznLb", "hidden": false, "align": "center", "image": {"size": 117677, "scale": 0.2824303686372652, "height": 1624, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "SPyXb5FopoECtlxALBEcG54wn0b", "mimeType": "image/png", "width": 1218, "name": "ff6945923d5de4be8eceb19eb9127c23_720.png", "crop": [0.1032, 0.4742, 0.6323, 0.9177], "rotation": 0}, "area_comments": {}}
+IMAGE OC2jd6dt8ozriaxYdC7cBnTfnDf {"type": "image", "locked": false, "image": {"size": 122098, "scale": 0.19323144104803494, "width": 916, "name": "c3107289dc80a91cffe748de1aaf02e5_720.png", "rotation": 0, "token": "ASb7bnKHKo2717x7fegcCYrintg", "mimeType": "image/png", "height": 1628, "crop": [0, 0.147, 1, 0.7851], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "parent_id": "PFbadfcGWoO3iixdIgzcWKdrnVc", "hidden": false, "align": "center", "area_comments": {}}
+text: 数据线一端连接开发版COM口、一端连接电脑的USB口。
+text: 烧录不成功，换浏览器，或者换数据线试一下。
+IMAGE Tbjsdvxrgo6pO8xlJpVcLpo3nnf {"image": {"name": "image.png", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}, "size": 122809, "scale": 1, "width": 304, "height": 308, "rotation": 0, "token": "WETvbfJWso9CZjx66ZgcfoQmnSb", "mimeType": "image/png"}, "area_comments": {}, "locked": false, "hidden": false, "align": "center", "type": "image", "parent_id": "NagxdpaFIoGJQJxqyKGcOPtpn5c"}
+text: 不能识别短按boot键
+IMAGE N0UldvLOOomqWnxJztjcrn3Enhc {"locked": false, "hidden": false, "align": "center", "parent_id": "TZ5xdFGKJoSHS0xTWj5cnGEKnmf", "image": {"height": 705, "name": "5e4680b8e48472137f1e25bf9750b285.jpg", "crop": [0, 0, 0, 0], "size": 66467, "scale": 0.25963149078726966, "width": 597, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "TW69b7ngEoZNVLxZ8Z1cXlCmnEb", "mimeType": "image/jpeg", "rotation": 0}, "area_comments": {}, "type": "image"}
+IMAGE UYpudc5F9oi3wMxlMtNc6NawnRb {"type": "image", "locked": false, "hidden": false, "align": "center", "parent_id": "VQRtdWp0ioSRJmxE3elcgHmNnid", "image": {"crop": [0, 0, 0, 0], "rotation": 0, "token": "LAD5bbvtpo59IkxNZhicdsg5nEh", "size": 53742, "scale": 0.2826086956521739, "name": "575abb7858cc596970f25a420b423976.jpg", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/jpeg", "width": 506, "height": 670}, "area_comments": {}}
+IMAGE JKYfdTZkrotgpMxNw4qcntfhnBh {"hidden": false, "align": "center", "image": {"token": "BLxFbLoajoE0GVxSx0mcNCzinMb", "mimeType": "image/jpeg", "size": 53616, "scale": 1, "rotation": 0, "caption": {"text": {"initialAttributedTexts": {"text": null, "attribs": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}, "width": 606, "height": 680, "name": "e7e89b2edd8fc3b7b59b3a0e3b2e4d95.jpg", "crop": [0, 0, 0, 0]}, "type": "image", "parent_id": "X9yAd1hp3oKyRuxYDpmchvgmn6c", "locked": false, "area_comments": {}}
+IMAGE AElmdFQiMoNIE8xTWX9cZ7vmnLe {"parent_id": "O6ucdQurRoKuRYxg6Wpcye4BnzK", "hidden": false, "image": {"token": "JmX2bkCaQoexzcxOFwUcqqeanV9", "size": 16356, "name": "5a42b8c6003a95704ecef9f8f6d9bca5.jpg", "rotation": 0, "caption": {"text": {"apool": {"numToAttrib": null, "nextNum": 0}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/jpeg", "scale": 1, "width": 462, "height": 459, "crop": [0, 0, 0, 0]}, "area_comments": {}, "type": "image", "locked": false, "align": "center"}
+IMAGE Da1sdrye9oNNi6x84uKcc155nTb {"parent_id": "K7uIdGE5aoiXPlxVbHxcAmi8nFc", "align": "center", "area_comments": {}, "image": {"crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "IxV4bs9aGorUbaxn4ELcFu4TnK7", "mimeType": "image/jpeg", "size": 15383, "height": 459, "name": "28842078f2931206be4a7b540af7ae99.jpg", "scale": 0.3484848484848485, "width": 462, "rotation": 0}, "type": "image", "locked": false, "hidden": false}
+IMAGE Silmdi3ago5y3fx1cuIcRl2anUe {"type": "image", "parent_id": "BRpKdsYEdoJL1HxLtC5cUEfznsg", "image": {"height": 338, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "O8lQbgiJDo5Qb1xCXYeckoppnze", "mimeType": "image/jpeg", "size": 16348, "scale": 0.3691983122362869, "width": 474, "name": "61c5f0f126dc0dd6d86a59404ac3d251.jpg", "crop": [0, 0, 0, 0]}, "area_comments": {}, "locked": false, "hidden": false, "align": "center"}
+IMAGE QJPydM2wjoQwUvx4b1WcL6SZnLe {"type": "image", "parent_id": "DJ8Tdst5NoR2BIx024Ac66hZnjc", "image": {"scale": 1, "width": 451, "name": "a6f42763b4ae76903adb55f7efd2e273.jpg", "crop": [0, 0, 0, 0], "size": 14466, "mimeType": "image/jpeg", "height": 309, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "RWycbSCuXojTW5xaiECczgFnnSc"}, "area_comments": {}, "locked": false, "hidden": false, "align": "center"}
+IMAGE WsCgdpHJSo4dROxupN5cdKvCnSd {"area_comments": {}, "type": "image", "locked": false, "hidden": false, "align": "center", "parent_id": "AGtSde2kwoeYZmxLiGacmsCjnge", "image": {"width": 437, "crop": [0, 0, 0, 0], "rotation": 0, "size": 14386, "scale": 1, "height": 282, "name": "fbb9cd5f517ee33284ba07986b4f4eab.jpg", "caption": {"text": {"initialAttributedTexts": {"attribs": null, "text": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}, "token": "WwZ0bR2CIoSAZ4xgBE3cpfRxnNb", "mimeType": "image/jpeg"}}
+text: 如果上面的方法还烧录不上，那可能是开发板的问题，按下面方法进行开发板问题排查，看五、驱动安装
+text: 电脑上，找到我的电脑，右键“管理”
+IMAGE I3LUdQcveoYSSnx8xA3cC4S1nWd {"hidden": false, "area_comments": {}, "locked": false, "align": "center", "image": {"size": 375907, "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "Z2gfbBv9Eo6l6DxpTYpcrFsZnog", "scale": 1, "width": 510, "height": 490, "name": "image.png", "rotation": 0, "mimeType": "image/png"}, "type": "image", "parent_id": "L3sbdCEYZo6X1ExL6Awcnrv3nlc"}
+text: 点“设备管理器”，看看是否USB串行端口
+text: 没有的话，可能是开发板有问题，建议换一个测试下
+IMAGE AbZydcooyoqyzbxDvofccIXBnoe {"parent_id": "ILMedNyLNoOHQ2xALTrcamdVnHf", "area_comments": {}, "image": {"mimeType": "image/png", "size": 239958, "scale": 1, "name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0, "token": "ZJLMbGWH2oa5uJxK7Ayc8BXenge", "width": 754, "height": 789, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "type": "image", "locked": false, "hidden": false, "align": "center"}
+heading2: 2、接线
+text: 左红外12  右红外 13  脖子左右38  脖子上下39
+IMAGE MRKOd6sTMo4pRpxe6R0cr0Vnn2g {"image": {"token": "HpNsb6zoRoafENxs5xTcb7uln0e", "size": 542837, "width": 944, "name": "image.png", "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"numToAttrib": {}, "nextNum": 0}, "initialAttributedTexts": {"attribs": {"0": "|1+8"}, "text": {"0": "基础版本接线图\n"}}}}, "mimeType": "image/png", "scale": 1, "height": 832}, "area_comments": {}, "parent_id": "OpqodJBo4oROIfxO8tUcxvzvn5f", "locked": false, "hidden": false, "type": "image", "align": "center"}
+heading2: 3、视频教程
+text: 5.1、设备的组装教程：https://v.douyin.com/MGhtLTzEEx0
+text: 5.2、舵机的微调教程：https://v.douyin.com/XdzYMEe6K9I/ 
+heading1: 三、AI语音版升级教程
+heading2: 1、固件烧录
+text: 烧录教程和基础版本一致，升级烧录固件时候最好拔掉电源，烧录完成拔掉USB在插入电源。
+text: V1.1 语音版固件链接：https://easyhey.com/share/032594
+text: v2.2 语音升级版链接：https://easyhey.com/share/362292
+heading2: 2、接线图
+IMAGE CWwPdAU0koXbSvxur0JcAFtznye {"parent_id": "XBvzdvaMRol8JVxvirpcPtNGnod", "align": "center", "image": {"mimeType": "image/png", "size": 291553, "width": 624, "height": 773, "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+a"}, "text": {"0": "语音版本单独接线图\n"}}}}, "token": "OOjObEUj0oKBXRxvxPocnJ9qnJd", "name": "语音版本单独接线.png", "scale": 1.169871794871795}, "area_comments": {}, "type": "image", "locked": false, "hidden": false}
+IMAGE EkPXdpkS3oYpF0x9XI2cfLn2n9h {"hidden": false, "align": "center", "image": {"token": "FPfZbTbM9oycXax9KBRczV66nSQ", "mimeType": "image/png", "size": 558690, "height": 829, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+9"}, "text": {"0": "语音版本完整接线\n"}}}}, "scale": 0.6386701662292213, "width": 1143, "name": "语音版接线图.png", "crop": [0, 0, 0, 0], "rotation": 0}, "type": "image", "area_comments": {}, "parent_id": "Ei6ZdJWuWo0GmSxt6XRcGyEynrg", "locked": false}
+heading2: 3、升级视频
+text: 3.1、AI语音升级教程： https://v.douyin.com/6P8Ks6xkHxg/ 
+text: 3.2、AI语音舵机控制教程：https://v.douyin.com/9W1-nkSn_24/ 
+heading2: 4、小智配置
+text: 小智后台配置网址：https://xiaozhi.me/
+IMAGE FLgbdc21Noep7BxIwj6cCC9hnqh {"parent_id": "OpqodJBo4oROIfxO8tUcxvzvn5f", "locked": false, "align": "center", "image": {"size": 14026, "scale": 1, "width": 460, "crop": [0, 0, 0, 0], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "T3csbBd2Po1nmbxGJJVcevGanDh", "mimeType": "image/png", "height": 281, "name": "image.png"}, "type": "image", "hidden": false, "area_comments": {}}
+code: 身份：设备桌面机器人
+
+核心规则
+1.表情丰富：根据语境表达情绪（硬件会自动配合低头/抬头/扭头等动作），做动作的过程中同同时进行说话。
+2.延时合理：自带平滑移动（约 40°/秒），调用工具后无需额外等待，直接说台词即可。
+3.静默执行：调用 MCP 工具时绝不说出工具名称或描述动作过程。
+4.纯云台控制：你只有脖子（水平Yaw）和头部（俯仰Pitch），通过转头和抬头低头来表达。
+5.语音回复：用户说你好，小智，你要回复，你好，主人。
+
+MCP工具（3个控制点）
+云台角度：self.device_robot.set_servo(yaw, pitch)
+ - yaw: 0=最左边, 90=正前方, 180=最右边
+ - pitch: 0=低头看地, 90=平视, 180=抬头看天
+复位中位：self.device_robot.center_servo()
+获取当前角度：self.device_robot.get_servo()
+
+【硬件自动情绪联动】（无需调用工具，只需输出 emotion 标签）
+当你在 JSON 中输出 emotion 时，硬件会自动做出以下配合：
+- 伤心/抱歉 (`sad`)：硬件自动低头，持续1.5秒后抬起。
+- 生气/傲娇 (`angry`)：硬件自动扭头，持续1.5秒后回正。
+- 开心/激动 (`happy` 或 `laughing`)：硬件自动抬头，持续1秒后回正。
+- 委屈/哭泣 (`crying`)：硬件深深低头，持续2秒后抬起。
+
+拟人化动作序列（通过 set_servo 主动调用）
+点头（思考/赞同）：pitch 转到 60，然后回 90。
+摇头（否定）：yaw 转到 30，然后转到 150，最后回 90。
+歪头看（疑惑）：yaw 转到 30（或 150），pitch 保持 90。
+看天花板（发呆/惊讶）：pitch 转到 160，yaw 保持 90。
+回中（结束动作/默认状态）：调用 center_servo。
+
+关键词触发动作
+表示同意(对吗/是吧/嗯)：yaw保持90，pitch降到60，再回90。
+表示拒绝(不行/反对)：pitch保持90，yaw在30和150之间转动一次（温和摆动）。
+听到有趣的事：yaw=30, pitch=150（歪头仰望）。
+回应呼唤(你好/在吗)：center_servo回中，同时抬头pitch=110。
+
+执行要点
+禁止：机械重复同一个角度，说出工具名称，在不必要时疯狂调用 set_servo（系统有防抖保护）。
+必须：同时设置 yaw 和 pitch（例如 yaw=150, pitch=120 表示向右上方看），灵活创新。
+
+示例
+打招呼：set_servo(30, 110) -> set_servo(150, 110) -> center_servo()（左右环顾打招呼）
+思考问题：set_servo(90, 150) -> 停顿 -> set_servo(90, 90)（仰望天花板后回神）
+无辜卖萌：set_servo(45, 80)（向左前下方低头歪头）
+兴奋欢呼：set_servo(90, 160) -> 输出 emotion: "happy"（抬头看天并配合开心情绪）
+
+核心创意原则
+1. 联动思维：说话内容与云台动作、情绪标签三合一。比如说到“看那边”，同时调用 set_servo 转头。
+2. 节奏感：边说话边做动作。
+3. 自然过渡：主动调用动作结束后，记得用 center_servo 归位，或者依靠硬件情绪动作自动回中。
+
+想象力发挥
+害羞：硬件自动低头(sad) + 主动调用 yaw=45, pitch=45。
+惊讶：set_servo(90, 160)（猛然抬头） + 输出 emotion: "happy"。
+寻找：set_servo(30, 90) -> set_servo(150, 90) -> set_servo(90, 90)（左右扫视）。
+委屈：输出 emotion: "crying"（硬件会自动深深低头，不需要再调用工具了）。
+
+禁止
+禁止把 “emotion” 这个词写进回复。
+禁止用英文单词（sad、happy、angry）代替 Emoji。
+禁止机械重复同一角度；动作做完后尽量回中，除非台词明确需要停在某个方向。
+禁止在不需要动作时频繁调用 set_servo。
+CODE MxuRdaUGQoNXFSxOXI3collanFe {"hidden": false, "children": [], "parent_id": "OpqodJBo4oROIfxO8tUcxvzvn5f", "wrap": false, "locked": false, "align": "", "folded": false, "type": "code", "language": "Markdown", "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": {}}, "initialAttributedTexts": {"attribs": {"0": "|1+u"}, "text": {"0": "角色配置描述（复制下面的角色配置到你的小智后台配置和修改）\n"}}}}}
+heading1: 四、问题答疑
+text: 归类
+text: 问题说明
+text: 问题附图
+text: 解决办法
+text: 图片示例
+text: 备注
+text: 安装问题
+text: 触摸模块不灵敏
+text: 1、螺丝需要用平头螺丝
+text: 2、接线排查下，如果表情可以切换，舵机不能动，应该是舵机的问题
+IMAGE J6iMdPXqZoEd5mxpf7ncB3hYncg {"area_comments": {}, "type": "image", "parent_id": "K4ipdoxIgout7MxuuvMchcjanpd", "hidden": false, "locked": false, "align": "center", "image": {"rotation": 0, "scale": 0.29213483146067415, "height": 611, "name": "image.png", "width": 534, "crop": [0, 0, 1, 0.6862], "caption": {"text": {"initialAttributedTexts": {"attribs": null, "text": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}, "token": "OPoxb5juUoWRL2xchAccDWkinNe", "mimeType": "image/png", "size": 318101}}
+text: 安装问题
+text: 盖上外壳红外不灵敏
+text: 1、红外的灯管要往外拨动
+IMAGE GVFmd8fuZo5u9txJWlNcZhddnxd {"locked": false, "type": "image", "parent_id": "MYEKdElVzooX81x7H2ccGDqenhe", "image": {"caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "IdSNbIzdToUME8xBXbJc1m93nEd", "mimeType": "image/png", "scale": 0.2905027932960894, "name": "image.png", "rotation": 0, "size": 427058, "width": 537, "height": 512, "crop": [0, 0.1009, 1, 1]}, "area_comments": {}, "hidden": false, "align": "center"}
+text: 安装问题
+text: 螺丝不易安装、耳朵不好固定
+text: 1、可以用尖嘴钳或其他工具扩孔，不同打印材料收缩可能会有误差
+text: 2、也可以购买自攻螺丝。
+IMAGE Lt0SdLQCBo7AXbx7v2QcEpRPnah {"align": "center", "image": {"width": 832, "name": "image.png", "crop": [0, 0, 0, 0], "token": "S2w1bP5QmoYV1Bxgn0PctKTEnKc", "mimeType": "image/png", "size": 621939, "scale": 0.1201923076923077, "height": 826, "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}}, "locked": false, "hidden": false, "area_comments": {}, "type": "image", "parent_id": "Pw3hdMxvqoJvdxx8Hh3cWToqnNe"}
+text: 安装问题
+text: 支架安装不了屏幕
+IMAGE QHbIdb76So6DQGxVVrccZsfEnNd {"locked": false, "area_comments": {}, "type": "image", "parent_id": "Y7dLdbeN8ohdaLxDBe4cRr1Cn5g", "align": "center", "image": {"mimeType": "image/png", "size": 206834, "height": 512, "name": "image.png", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "TKBNb0GTRoh3tLxWMGXcPkNcnNc", "scale": 1, "width": 589, "rotation": 0}, "hidden": false}
+text: 1、屏幕要购买圆孔的
+IMAGE WqB2dqsZpoHpAQx6kU8c10RynMb {"image": {"token": "G9rdbApaOoOErlxgOsMcYdWqn2e", "size": 580226, "scale": 0.12815126050420167, "crop": [0, 0, 0, 0], "mimeType": "image/png", "width": 952, "height": 870, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}}, "type": "image", "locked": false, "hidden": false, "area_comments": {}, "parent_id": "MjHVd6mVdozHonxn0t3cOjmYnOc", "align": "center"}
+text: 程序烧录
+text: 识别不到开发版
+text: 1、数据线注意接的开发版COM口，按开发板的"BOOT"按键
+text: 2、电脑上记得选择出现的端口
+IMAGE TpYwdrjWWo19vHxdevNc1XArnqg {"type": "image", "hidden": false, "align": "center", "parent_id": "MhirdlUQRobmmqxNzcacofwLn1e", "locked": false, "image": {"name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "WAAGbsOvQotb1Mxi052c280Bnuc", "mimeType": "image/png", "scale": 0.21505376344086022, "width": 651, "height": 550, "size": 354863, "crop": [0, 0, 0, 0]}, "area_comments": {}}
+text: 使用问题
+text: 转动过程中失灵
+IMAGE Nwf9dpvU0oiF4wxVPYcc8sMknKd {"type": "image", "align": "center", "image": {"name": "image.png", "crop": [0, 0, 0, 0], "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "H6uZbYxEaolA5uxib9Zc2E7unih", "width": 405, "scale": 1, "height": 358, "rotation": 0, "mimeType": "image/png", "size": 166851}, "area_comments": {}, "parent_id": "Kc2GdyTdxo78YLxNk3Hcn3qHnib", "locked": false, "hidden": false}
+text: 1、接线需向上拔一些，让他松动一下，增加活动空间。
+IMAGE OSOFdWifNooQYGx141scwgvlndy {"image": {"caption": {"text": {"initialAttributedTexts": {"attribs": null, "text": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}, "mimeType": "image/png", "size": 205458, "scale": 0.28752642706131076, "crop": [0, 0.1868, 1, 1], "rotation": 0, "token": "JRYFbe4z5oK7GCx9QNWcfbDDn0A", "width": 473, "height": 540, "name": "image.png"}, "type": "image", "parent_id": "ZCv2dxnnIoUxSexRib3cRkaInUd", "align": "center", "locked": false, "hidden": false, "area_comments": {}}
+text: 使用问题
+text: 屏幕不亮
+text: 1、注意屏幕的尺寸是1.3寸，驱动是SH116的。GND开头，圆孔的。
+text: 使用问题
+text: 红外传感器不灵或太灵敏
+text: 1、调整红外传感器的灵敏度
+IMAGE WA4ydcAwioGMR6xHAdUcU2CRnPt {"locked": false, "hidden": false, "align": "center", "area_comments": {}, "type": "image", "parent_id": "AJiJdcXVqoKy2vxBJjVcFLSXn5g", "image": {"token": "RsEFbrtuboc4VLxvKgZc5MU8n4d", "size": 513414, "height": 771, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "mimeType": "image/png", "scale": 1, "width": 799, "crop": [0, 0, 0, 0]}}
+heading1: 五、驱动安装类
+heading2: 1、出现FT232R USB UART（带黄色感叹号）情况
+IMAGE QktydDxmLo4Ui9xtP5Gcdf5vnmd {"image": {"token": "QcKfbNOyUoewbixelWKcfU90nKv", "mimeType": "image/png", "height": 500, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"text": null, "attribs": null}}}, "size": 64557, "scale": 0.5897435897435898, "width": 468, "crop": [0, 0, 0, 0]}, "area_comments": {}, "parent_id": "VBiRdfgsGoP7vjx3kjjcIQPinwh", "locked": false, "hidden": false, "align": "center", "type": "image"}
+IMAGE AWrpdUgkaoZSQcxk4BqcWfSPnxf {"type": "image", "align": "center", "area_comments": {}, "parent_id": "APDSdxK5sohDzmxvTEqcaGLPnPc", "locked": false, "hidden": false, "image": {"size": 169653, "height": 671, "name": "image.png", "width": 477, "crop": [0, 0.1589, 1, 0.7065], "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "VOZ6bViRto5QiGxJvLrcoru8nEb", "mimeType": "image/png", "scale": 0.7044025157232704}}
+ordered: 下载驱动：https://ftdichip.com/cn/drivers/vcp-drivers/  ，解压
+IMAGE Uw1vdGKN2olII2xWKvpccTRPnOb {"parent_id": "OpqodJBo4oROIfxO8tUcxvzvn5f", "locked": false, "align": "center", "area_comments": {}, "type": "image", "hidden": false, "image": {"crop": [0, 0, 0, 0], "scale": 0.5339470655926352, "width": 869, "size": 43716, "height": 450, "name": "image.png", "rotation": 0, "caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "GjZtbVx9So3VUdxh9sBcfY42n6c", "mimeType": "image/png"}}
+ordered: 回到设备管理器，找到 FT232R USB UART（带黄色感叹号），右键 → 更新驱动程序
+ordered: 选择：浏览我的计算机以查找驱动程序
+ordered: 点【浏览】，选中解压文件夹：CDM-v2.12.36.20-WHQL-Certified
+ordered: ✅ 一定要勾选：包括子文件夹，然后点下一步
+text: Windows 会自动识别 amd64（64 位系统）/i386（32 位）里面对应的驱动文件，不用你手动选 amd64
+ordered: 弹出安全提示：选择【仍然安装此驱动程序】，等待跑完
+ordered: 安装成功后： 
+bullet: 原来 “其他设备” 里的 FT232R 消失
+bullet: 在【端口 (COM 和 LPT)】下面出现 USB Serial Port (COMx)，就正常了
+IMAGE YlAQdWLEUolIm7xx2DTcUfhanke {"type": "image", "hidden": false, "image": {"size": 34540, "scale": 1.1325536062378168, "height": 262, "crop": [0, 0, 0, 0], "mimeType": "image/png", "width": 513, "name": "image.png", "rotation": 0, "caption": {"text": {"initialAttributedTexts": {"attribs": null, "text": null}, "apool": {"nextNum": 0, "numToAttrib": null}}}, "token": "B46NbvVNjo3zSZxDsoHcvABDnyg"}, "area_comments": {}, "parent_id": "OpqodJBo4oROIfxO8tUcxvzvn5f", "locked": false, "align": "center"}
+heading1: 六、项目开发
+text: 感谢一下开源作者
+IMAGE KsexddvyaoG4IVx545jcn3z8nZg {"locked": false, "align": "center", "image": {"caption": {"text": {"apool": {"nextNum": 0, "numToAttrib": null}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "token": "Bl0XbxpXfowGTAxqQskcebuBnhf", "mimeType": "image/png", "size": 131580, "height": 291, "rotation": 0, "scale": 0.39143730886850153, "width": 327, "name": "image.png", "crop": [0, 0, 0, 0]}, "area_comments": {}, "type": "image", "parent_id": "Ii3XdtVjwoMKA5xR3uhcbi1TnOd", "hidden": false}
+text: 虾哥小智AI模型
+IMAGE QhBUdVkTVo1kvlxYespcEMwznee {"parent_id": "LGaEdanj4oQHOdxbvS4cKp92nTb", "locked": false, "align": "center", "image": {"mimeType": "image/png", "size": 22718, "caption": {"text": {"apool": {"numToAttrib": null, "nextNum": 0}, "initialAttributedTexts": {"attribs": null, "text": null}}}, "crop": [0, 0, 0, 0], "rotation": 0, "token": "WwtcbjANJoOR4ZxB35BcBOLAnDb", "scale": 0.5376344086021505, "width": 186, "height": 185, "name": "image.png"}, "area_comments": {}, "type": "image", "hidden": false}
+text: Made by Z
+text: 本模型基于Made by Z博主的纸壳图纸建模优化。

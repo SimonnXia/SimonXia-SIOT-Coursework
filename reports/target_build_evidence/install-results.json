@@ -1,0 +1,23 @@
+[
+  {
+    "step": "install-s3",
+    "argv": [
+      "./install.sh",
+      "esp32s3"
+    ],
+    "started_utc": "2026-12-07T03:12:26.449162+00:00",
+    "exit_code": 0
+  },
+  {
+    "step": "install-cmake-ninja",
+    "argv": [
+      "python3",
+      "tools/idf_tools.py",
+      "install",
+      "cmake",
+      "ninja"
+    ],
+    "started_utc": "2026-12-07T03:15:54.544624+00:00",
+    "exit_code": 0
+  }
+]

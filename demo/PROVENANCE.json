@@ -1,0 +1,15 @@
+{
+  "kind": "synthetic",
+  "label": "Synthetic seven-day demonstration \u2014 not hardware measurements.",
+  "seed": 71003,
+  "timezone": "Asia/Shanghai",
+  "start": 1796140800.0,
+  "end_exclusive": 1796745600.0,
+  "nominal_sample_hz": 1,
+  "generator": "tools/demo/generate_week.py",
+  "method": "Scripted daily contexts, periodic voice and commanded-motion cycles; seeded noise. Missing intervals deliberately inserted. No human observations or success labels generated.",
+  "samples": 591000,
+  "events": 6920,
+  "audio_processed_seconds": 554614.0,
+  "sample_coverage_percent": 97.71825396825396
+}
